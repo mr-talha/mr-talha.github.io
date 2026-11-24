@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Try It On Me illustration">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f472b6" stop-opacity="0.3"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient>
+
+<style>
+.t{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;fill:#e5e7eb}
+.m{fill:#9ca3af}
+.box{fill:#0b1220;stroke:#27324a;stroke-width:2}
+.hl{fill:#0b1220;stroke:#f472b6;stroke-width:3}
+.ln{stroke:#475569;stroke-width:3;fill:none}
+.ar{fill:#475569}
+.acc{fill:#f472b6}
+</style></defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<path d="M-50 180 C 250 40, 520 60, 780 160 C 980 240, 1140 210, 1250 140 L 1250 -50 L -50 -50 Z" fill="url(#gl)"/>
+<text class="t" x="84" y="120" font-size="54" font-weight="800">Try It On Me</text>
+<text class="t m" x="84" y="168" font-size="26">Virtual try-on from any clothing store</text>
+<rect class="box" x="84" y="250" width="230" height="170" rx="18"/><text class="t" x="106" y="292" font-size="28" font-weight="700">Your photo</text><text class="t m" x="106" y="330" font-size="22">saved once</text><text class="t m" x="106" y="362" font-size="22">in the portal</text><path class="ln" d="M318 335 L355 335"/><path class="ar" d="M355 335 l-14 -9 l0 18 z"/><rect class="box" x="359" y="250" width="230" height="170" rx="18"/><text class="t" x="381" y="292" font-size="28" font-weight="700">Outfit</text><text class="t m" x="381" y="330" font-size="22">pick images</text><text class="t m" x="381" y="362" font-size="22">on a store page</text><path class="ln" d="M593 335 L630 335"/><path class="ar" d="M630 335 l-14 -9 l0 18 z"/><rect class="hl" x="634" y="250" width="230" height="170" rx="18"/><text class="t" x="656" y="292" font-size="28" font-weight="700">Local server</text><text class="t m" x="656" y="330" font-size="22">keeps the key</text><text class="t m" x="656" y="362" font-size="22">private</text><path class="ln" d="M868 335 L905 335"/><path class="ar" d="M905 335 l-14 -9 l0 18 z"/><rect class="box" x="909" y="250" width="230" height="170" rx="18"/><text class="t" x="931" y="292" font-size="28" font-weight="700">Try-on model</text><text class="t m" x="931" y="330" font-size="22">Pruna AI</text><text class="t m" x="931" y="362" font-size="22">p-image-try-on</text><path class="ln" d="M1024 420 L1024 520"/><path class="ar" d="M1024 520 l-9 -14 l18 0 z"/><rect class="hl" x="794" y="530" width="322" height="170" rx="18"/><text class="t" x="816" y="572" font-size="28" font-weight="700">Result</text><text class="t m" x="816" y="610" font-size="22">opens in a new</text><text class="t m" x="816" y="642" font-size="22">tab</text><rect class="box" x="84" y="530" width="560" height="260" rx="18"/><text class="t" x="106" y="572" font-size="28" font-weight="700">Two ways in</text><text class="t m" x="106" y="610" font-size="22">Chrome extension on product pages</text><text class="t m" x="106" y="642" font-size="22">right-click any picture</text><text class="t m" x="106" y="674" font-size="22">or the local web portal</text><text class="t m" x="106" y="706" font-size="22">up to 11 images combined</text>
+<text class="t m" x="84" y="855" font-size="20">Illustration of the design, not a screenshot.</text>
+</svg>

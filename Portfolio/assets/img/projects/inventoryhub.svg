@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="InventoryHub illustration">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22c55e" stop-opacity="0.3"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></linearGradient>
+
+<style>
+.t{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;fill:#e5e7eb}
+.m{fill:#9ca3af}
+.box{fill:#0b1220;stroke:#27324a;stroke-width:2}
+.hl{fill:#0b1220;stroke:#22c55e;stroke-width:3}
+.ln{stroke:#475569;stroke-width:3;fill:none}
+.ar{fill:#475569}
+.acc{fill:#22c55e}
+</style></defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<path d="M-50 180 C 250 40, 520 60, 780 160 C 980 240, 1140 210, 1250 140 L 1250 -50 L -50 -50 Z" fill="url(#gl)"/>
+<text class="t" x="84" y="120" font-size="54" font-weight="800">InventoryHub</text>
+<text class="t m" x="84" y="168" font-size="26">Self-hosted IT asset and stock management</text>
+<rect class="box" x="84" y="230" width="1032" height="320" rx="20"/><rect x="84" y="230" width="1032" height="58" rx="20" fill="#162033"/><text class="t m" x="110" y="268" font-size="20">Asset</text><text class="t m" x="360" y="268" font-size="20">Status</text><text class="t m" x="560" y="268" font-size="20">Assigned to</text><text class="t m" x="800" y="268" font-size="20">Warranty</text><text class="t" x="110" y="330" font-size="21">Laptop  LT-0142</text><circle cx="372" cy="323" r="7" fill="#22c55e"/><text class="t" x="388" y="330" font-size="21">Deployed</text><text class="t" x="560" y="330" font-size="21">Sara</text><text class="t" x="800" y="330" font-size="21">Mar 2027</text><text class="t" x="110" y="384" font-size="21">LCD  MN-0077</text><circle cx="372" cy="377" r="7" fill="#38bdf8"/><text class="t" x="388" y="384" font-size="21">Ready</text><text class="t" x="560" y="384" font-size="21">-</text><text class="t" x="800" y="384" font-size="21">Jun 2026</text><text class="t" x="110" y="438" font-size="21">Desktop  DT-0031</text><circle cx="372" cy="431" r="7" fill="#fbbf24"/><text class="t" x="388" y="438" font-size="21">In repair</text><text class="t" x="560" y="438" font-size="21">-</text><text class="t" x="800" y="438" font-size="21">Jan 2026</text><text class="t" x="110" y="492" font-size="21">Printer  PR-0009</text><circle cx="372" cy="485" r="7" fill="#22c55e"/><text class="t" x="388" y="492" font-size="21">Deployed</text><text class="t" x="560" y="492" font-size="21">Front desk</text><text class="t" x="800" y="492" font-size="21">Aug 2027</text><rect class="hl" x="84" y="580" width="330" height="220" rx="18"/><text class="t" x="106" y="622" font-size="28" font-weight="700">Roles</text><text class="t m" x="106" y="660" font-size="22">permission matrix</text><text class="t m" x="106" y="692" font-size="22">extra grants per user</text><rect class="box" x="435" y="580" width="330" height="220" rx="18"/><text class="t" x="457" y="622" font-size="28" font-weight="700">Vault</text><text class="t m" x="457" y="660" font-size="22">passwords encrypted</text><text class="t m" x="457" y="692" font-size="22">at rest, reveal is logged</text><rect class="box" x="786" y="580" width="330" height="220" rx="18"/><text class="t" x="808" y="622" font-size="28" font-weight="700">Audit log</text><text class="t m" x="808" y="660" font-size="22">every change and</text><text class="t m" x="808" y="692" font-size="22">sign-in recorded</text>
+<text class="t m" x="84" y="855" font-size="20">Sample rows are made up. Illustration of the design, not a screenshot.</text>
+</svg>

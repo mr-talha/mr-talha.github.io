@@ -1561,3 +1561,44 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+
+/*--------------------------------------------------------------
+# Experience Section
+--------------------------------------------------------------*/
+.experience .exp-item {
+  background: var(--surface-color);
+  padding: 28px 30px;
+  margin-bottom: 24px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.06);
+}
+
+.experience .exp-item h4 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+  color: var(--heading-color);
+}
+
+.experience .exp-item .exp-meta {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 14px;
+  color: var(--accent-color);
+}
+
+.experience .exp-item ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.experience .exp-item li {
+  margin-bottom: 8px;
+}
+
+.experience .exp-item.skills p {
+  margin-bottom: 14px;
+}
+
+.experience .exp-item.skills strong {
+  color: var(--heading-color);
+}

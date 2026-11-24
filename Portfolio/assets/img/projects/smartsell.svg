@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="SmartSell illustration">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.3"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+
+<style>
+.t{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;fill:#e5e7eb}
+.m{fill:#9ca3af}
+.box{fill:#0b1220;stroke:#27324a;stroke-width:2}
+.hl{fill:#0b1220;stroke:#38bdf8;stroke-width:3}
+.ln{stroke:#475569;stroke-width:3;fill:none}
+.ar{fill:#475569}
+.acc{fill:#38bdf8}
+</style></defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<path d="M-50 180 C 250 40, 520 60, 780 160 C 980 240, 1140 210, 1250 140 L 1250 -50 L -50 -50 Z" fill="url(#gl)"/>
+<text class="t" x="84" y="120" font-size="54" font-weight="800">SmartSell</text>
+<text class="t m" x="84" y="168" font-size="26">Multi-tenant SaaS for small shops on .NET 10 and React</text>
+<rect class="box" x="84" y="230" width="560" height="92" rx="16"/><text class="t" x="108" y="270" font-size="26" font-weight="700">React 18 + TypeScript</text><text class="t m" x="108" y="302" font-size="20">Vite client</text><rect class="hl" x="84" y="340" width="560" height="92" rx="16"/><text class="t" x="108" y="380" font-size="26" font-weight="700">SmartSell.Api</text><text class="t m" x="108" y="412" font-size="20">endpoints, JWT, tenant check</text><rect class="box" x="84" y="450" width="560" height="92" rx="16"/><text class="t" x="108" y="490" font-size="26" font-weight="700">SmartSell.Application</text><text class="t m" x="108" y="522" font-size="20">use cases and contracts</text><rect class="box" x="84" y="560" width="560" height="92" rx="16"/><text class="t" x="108" y="600" font-size="26" font-weight="700">SmartSell.Domain</text><text class="t m" x="108" y="632" font-size="20">entities and business rules</text><rect class="box" x="84" y="670" width="560" height="92" rx="16"/><text class="t" x="108" y="710" font-size="26" font-weight="700">SmartSell.Infrastructure</text><text class="t m" x="108" y="742" font-size="20">EF Core, SQL Server / PostgreSQL</text><rect class="hl" x="700" y="230" width="416" height="250" rx="18"/><text class="t" x="722" y="272" font-size="28" font-weight="700">Multi-tenant</text><text class="t m" x="722" y="310" font-size="22">TenantId on every table</text><text class="t m" x="722" y="342" font-size="22">query filters per tenant</text><text class="t m" x="722" y="374" font-size="22">plans and location limits</text><text class="t m" x="722" y="406" font-size="22">audit and soft delete</text><rect class="box" x="700" y="510" width="416" height="270" rx="18"/><text class="t" x="722" y="552" font-size="28" font-weight="700">Shop modules</text><text class="t m" x="722" y="590" font-size="22">orders and fulfilment</text><text class="t m" x="722" y="622" font-size="22">inventory and vendors</text><text class="t m" x="722" y="654" font-size="22">customers, accounts</text><text class="t m" x="722" y="686" font-size="22">expenses and reports</text>
+<text class="t m" x="84" y="855" font-size="20">Illustration of the design, not a screenshot.</text>
+</svg>

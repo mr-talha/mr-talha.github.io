@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="How the assistant answers illustration">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.3"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+
+<style>
+.t{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;fill:#e5e7eb}
+.m{fill:#9ca3af}
+.box{fill:#0b1220;stroke:#27324a;stroke-width:2}
+.hl{fill:#0b1220;stroke:#38bdf8;stroke-width:3}
+.ln{stroke:#475569;stroke-width:3;fill:none}
+.ar{fill:#475569}
+.acc{fill:#38bdf8}
+</style></defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<path d="M-50 180 C 250 40, 520 60, 780 160 C 980 240, 1140 210, 1250 140 L 1250 -50 L -50 -50 Z" fill="url(#gl)"/>
+<text class="t" x="84" y="120" font-size="54" font-weight="800">How the assistant answers</text>
+<text class="t m" x="84" y="168" font-size="26">Retrieval over the portal&#x27;s own data, model runs locally</text>
+<rect class="box" x="84" y="250" width="230" height="170" rx="18"/><text class="t" x="106" y="292" font-size="28" font-weight="700">Question</text><text class="t m" x="106" y="330" font-size="22">typed or spoken</text><text class="t m" x="106" y="362" font-size="22">(speech-to-text)</text><path class="ln" d="M318 335 L355 335"/><path class="ar" d="M355 335 l-14 -9 l0 18 z"/><rect class="box" x="359" y="250" width="230" height="170" rx="18"/><text class="t" x="381" y="292" font-size="28" font-weight="700">Match</text><text class="t m" x="381" y="330" font-size="22">keyword scoring</text><text class="t m" x="381" y="362" font-size="22">of snippets</text><path class="ln" d="M593 335 L630 335"/><path class="ar" d="M630 335 l-14 -9 l0 18 z"/><rect class="box" x="634" y="250" width="230" height="170" rx="18"/><text class="t" x="656" y="292" font-size="28" font-weight="700">Context</text><text class="t m" x="656" y="330" font-size="22">best 12 snippets,</text><text class="t m" x="656" y="362" font-size="22">capped at 10k chars</text><path class="ln" d="M868 335 L905 335"/><path class="ar" d="M905 335 l-14 -9 l0 18 z"/><rect class="hl" x="909" y="250" width="230" height="170" rx="18"/><text class="t" x="931" y="292" font-size="28" font-weight="700">Local LLM</text><text class="t m" x="931" y="330" font-size="22">Ollama on the</text><text class="t m" x="931" y="362" font-size="22">same server</text><path class="ln" d="M1024 420 L1024 520"/><path class="ar" d="M1024 520 l-9 -14 l18 0 z"/><rect class="hl" x="794" y="530" width="322" height="170" rx="18"/><text class="t" x="816" y="572" font-size="28" font-weight="700">Answer</text><text class="t m" x="816" y="610" font-size="22">grounded in portal</text><text class="t m" x="816" y="642" font-size="22">data, shown in chat</text><rect class="box" x="84" y="530" width="560" height="270" rx="18"/><text class="t" x="106" y="572" font-size="28" font-weight="700">Knowledge it can see</text><text class="t m" x="106" y="610" font-size="22">units, projects, directory</text><text class="t m" x="106" y="642" font-size="22">calendar, announcements, news</text><text class="t m" x="106" y="674" font-size="22">courses, public documents</text><text class="t m" x="106" y="706" font-size="22">cached for 5 minutes</text><rect class="box" x="670" y="720" width="446" height="80" rx="14" stroke="#ef4444"/><text class="t" x="692" y="752" font-size="22" font-weight="700">Kept out on purpose</text><text class="t m" x="692" y="782" font-size="19">tickets, expenses, approvals, users</text>
+<text class="t m" x="84" y="855" font-size="20">Illustration of the design, not a screenshot.</text>
+</svg>

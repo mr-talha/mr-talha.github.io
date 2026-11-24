@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="PFAS Help Chatbot illustration">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.3"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+
+<style>
+.t{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;fill:#e5e7eb}
+.m{fill:#9ca3af}
+.box{fill:#0b1220;stroke:#27324a;stroke-width:2}
+.hl{fill:#0b1220;stroke:#a78bfa;stroke-width:3}
+.ln{stroke:#475569;stroke-width:3;fill:none}
+.ar{fill:#475569}
+.acc{fill:#a78bfa}
+</style></defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<path d="M-50 180 C 250 40, 520 60, 780 160 C 980 240, 1140 210, 1250 140 L 1250 -50 L -50 -50 Z" fill="url(#gl)"/>
+<text class="t" x="84" y="120" font-size="54" font-weight="800">PFAS Help Chatbot</text>
+<text class="t m" x="84" y="168" font-size="26">Standalone RAG chatbot configured with a PFAS knowledge base</text>
+<rect class="box" x="84" y="260" width="230" height="170" rx="18"/><text class="t" x="106" y="302" font-size="28" font-weight="700">Knowledge</text><text class="t m" x="106" y="340" font-size="22">help guide</text><text class="t m" x="106" y="372" font-size="22">website pages</text><text class="t m" x="106" y="404" font-size="22">PDFs</text><path class="ln" d="M318 345 L355 345"/><path class="ar" d="M355 345 l-14 -9 l0 18 z"/><rect class="box" x="359" y="260" width="230" height="170" rx="18"/><text class="t" x="381" y="302" font-size="28" font-weight="700">Index</text><text class="t m" x="381" y="340" font-size="22">chunks and</text><text class="t m" x="381" y="372" font-size="22">embeddings</text><path class="ln" d="M593 345 L630 345"/><path class="ar" d="M630 345 l-14 -9 l0 18 z"/><rect class="hl" x="634" y="260" width="230" height="170" rx="18"/><text class="t" x="656" y="302" font-size="28" font-weight="700">Chat API</text><text class="t m" x="656" y="340" font-size="22">retrieves, asks</text><text class="t m" x="656" y="372" font-size="22">the model</text><path class="ln" d="M868 345 L905 345"/><path class="ar" d="M905 345 l-14 -9 l0 18 z"/><rect class="box" x="909" y="260" width="230" height="170" rx="18"/><text class="t" x="931" y="302" font-size="28" font-weight="700">Widget</text><text class="t m" x="931" y="340" font-size="22">two-line embed</text><text class="t m" x="931" y="372" font-size="22">on any website</text><rect class="box" x="84" y="500" width="500" height="250" rx="18"/><text class="t" x="106" y="542" font-size="28" font-weight="700">Self-hosted bot</text><text class="t m" x="106" y="580" font-size="22">runs on your own server</text><text class="t m" x="106" y="612" font-size="22">any OpenAI-compatible model</text><text class="t m" x="106" y="644" font-size="22">or a local Ollama one</text><text class="t m" x="106" y="676" font-size="22">chats grouped and exportable</text><rect class="hl" x="640" y="500" width="476" height="250" rx="20"/><text class="t" x="664" y="544" font-size="26" font-weight="700">PFAS help bot</text><rect x="664" y="570" width="300" height="52" rx="12" fill="#1e293b"/><text class="t" x="680" y="603" font-size="19">How do I raise a ticket?</text><rect x="664" y="640" width="430" height="90" rx="12" fill="#16253d"/><text class="t" x="680" y="672" font-size="18">Log in at the Admin page, open</text><text class="t" x="680" y="698" font-size="18">Tickets, then New.  Source: Help guide</text>
+<text class="t m" x="84" y="855" font-size="20">Built on the open-source Bolnee-Chat platform. Illustration of the design, not a screenshot.</text>
+</svg>
