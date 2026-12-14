@@ -3,965 +3,659 @@
 
 <head>
     <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <title>Muhammad Talha Hameed Khan | Full-Stack .NET Developer & AI Automation</title>
-    <meta name="description" content="Full-stack .NET developer in Lahore building ASP.NET Core and React apps, AI chatbots, RAG over company data, and workflow automation.">
-    <meta name="keywords" content="ASP.NET Core, .NET developer, React, TypeScript, AI automation, chatbot, RAG, Ollama, Azure, Lahore">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Muhammad Talha Hameed Khan | .NET Engineering &amp; Applied AI</title>
+    <meta name="description" content="Muhammad Talha Hameed Khan, full-stack .NET developer in Lahore. ASP.NET Core and React systems, private AI assistants over company data, and workflow automation, for teams in Europe and the Gulf.">
+    <meta name="keywords" content="ASP.NET Core developer, .NET developer, AI automation, RAG chatbot, Ollama, React, Azure, remote developer Europe, developer UAE, developer Saudi Arabia">
+    <meta name="author" content="Muhammad Talha Hameed Khan">
+    <meta name="theme-color" content="#f2ede3">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Muhammad Talha Hameed Khan | .NET Engineering & Applied AI">
+    <meta property="og:description" content="Field notes and finished work: ASP.NET Core systems, private AI assistants and automation.">
+    <meta property="og:image" content="assets/img/projects/pfas-assistant.svg">
 
-    <!-- Favicons -->
     <link href="assets/img/talha2.webp" rel="icon">
     <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com" rel="preconnect">
-    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
-
-    <!-- Vendor CSS Files -->
-    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <!-- Main CSS File -->
-    <link href="assets/css/main.css" rel="stylesheet">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="assets/css/site.css" rel="stylesheet">
 </head>
 
-<body class="index-page">
+<body>
+    <a class="skip" href="#main">Skip to the front page</a>
 
-    <header id="header" class="header d-flex align-items-center fixed-top">
-        <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+    <div class="page">
 
-            <a href="index.html" class="logo d-flex align-items-center">
-                <!-- Uncomment the line below if you also wish to use an image logo -->
-                <!-- <img src="assets/img/logo.png" loading="lazy" decoding="async" alt=""> -->
-                <!--        <h1 class="sitename">Talha</h1>-->
-            </a>
-
-            <nav id="navmenu" class="navmenu">
-                <ul>
-                    <li><a href="#hero" class="active">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#testimonials">Reviews</a></li>
-                    <li><a href="#portfolio">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-            </nav>
-
+        <!-- top strip -->
+        <div class="strip">
+            <span id="dateline">Lahore edition</span>
+            <div class="clocks" aria-label="Current time in my city and in the regions I work with">
+                <span class="here">Lahore <b data-tz="Asia/Karachi">--:--</b></span>
+                <span>Dubai <b data-tz="Asia/Dubai">--:--</b></span>
+                <span>Riyadh <b data-tz="Asia/Riyadh">--:--</b></span>
+                <span>Berlin <b data-tz="Europe/Berlin">--:--</b></span>
+                <span>London <b data-tz="Europe/London">--:--</b></span>
+            </div>
         </div>
-    </header>
 
-    <main class="main">
+        <!-- masthead -->
+        <header class="masthead">
+            <div class="over"><span>Vol. IV &middot; four years in production</span><span>Printed in Lahore, read wherever</span></div>
+            <h1>Muhammad Talha</h1>
+            <p class="under">Notes and finished work on <em>.NET engineering</em> and <em>applied AI</em></p>
+        </header>
 
-        <!-- Hero Section -->
-        <section id="hero" class="hero section dark-background">
+        <nav class="index-nav" aria-label="Sections">
+            <a href="#main"><span>A1</span>Front page</a>
+            <a href="#work"><span>A2</span>The index</a>
+            <a href="#corrections"><span>A3</span>Corrections</a>
+            <a href="#career"><span>B1</span>Career</a>
+            <a href="#classifieds"><span>B2</span>Classifieds</a>
+            <a href="#letters"><span>B3</span>Letters</a>
+            <a href="#desk"><span>C1</span>Write to the desk</a>
+        </nav>
 
-            <img src="assets/img/hero-bg.svg" fetchpriority="high" alt="" data-aos="fade-in">
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-                <h2>Muhammad Talha Hameed Khan<br></h2>
-                <p>I'm <span class="typed" data-typed-items="a Full-Stack .NET Developer, an AI Automation & Chatbot Builder, building with ASP.NET Core and React, working with Local LLMs & RAG, building APIs and SSO on Azure">a Full-Stack .NET Developer</span></p>
-                <div class="social-links">
-                    <a href="assets/resume/MTalhaDotnetFullStack.pdf" target="_blank"><i class="bi bi-file-earmark-person"></i></a>
-                    <a href="https://github.com/mr-talha" target="_blank"><i class="bi bi-github"></i></a>
-                    <a href="https://www.facebook.com/talha.hameed.75" target="_blank"><i class="bi bi-facebook"></i></a>
-                    <a href="https://www.instagram.com/tal_haha.27/" target="_blank"><i class="bi bi-instagram"></i></a>
-                    <a href="https://www.linkedin.com/in/muhammadtalhahameed/" target="_blank"><i class="bi bi-linkedin"></i></a>
-                </div>
+        <div class="ticker" aria-label="Recent notes">
+            <span class="label">Lately</span>
+            <div class="track">
+                <span>Speech-to-text added to the PFAS portal assistants</span>
+                <span>Llama 3.1 running on-prem through Ollama, no data leaves the server</span>
+                <span>SmartSell gets a Customer 360 view</span>
+                <span>Open to remote work with teams in Europe and the GCC</span>
+                <span>Based in Lahore, GMT+5</span>
             </div>
+        </div>
 
-        </section><!-- /Hero Section -->
-        <!-- About Section -->
-        <section id="about" class="about section">
+        <main id="main">
 
-            <!-- Section Title -->
-            <div class="container section-title" data-aos="fade-up">
-                <h2>About</h2>
+            <!-- ================= A1 front page ================= -->
+            <div class="front">
 
-            </div><!-- End Section Title -->
+                <section class="note" aria-labelledby="note-h">
+                    <span class="kicker spot">From the desk</span>
+                    <h2 id="note-h">Why this page looks like a newspaper</h2>
+                    <p>Talha here. I've spent four years building .NET systems: APIs, sign-in, dashboards, the plumbing behind them. Lately most of my days go into wiring language models into those systems, carefully.</p>
+                    <p>A portfolio is really a record of what got shipped and what got fixed, so I laid mine out like one. The index lists the work. The corrections column lists the bugs I tracked down. If something here looks like the problem on your desk, write to me.</p>
+                    <div class="sig">M. Talha<small>Full Stack .NET Developer, Nexius</small></div>
+                    <div class="stamp">Available<br>for remote work<small>teams in Europe &amp; the GCC</small></div>
+                </section>
 
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="row gy-4 justify-content-between">
-                    <div class="col-lg-4 profile-img align-self-start">
-                        <img src="assets/img/talha2.webp" loading="lazy" decoding="async" class="img-fluid" alt="">
+                <article class="lead" aria-labelledby="lead-h">
+                    <span class="kicker spot">Lead story &middot; Applied AI</span>
+                    <h2 id="lead-h">The office chatbot that keeps company data in the building</h2>
+                    <p class="deck">For an internal portal, Talha built an assistant that answers staff questions from the portal's own records. The model runs on the company's server, and tickets, expenses and approvals are kept out of its reach.</p>
+                    <div class="byline"><span>By M. Talha</span><span>ASP.NET Core &middot; Angular &middot; Ollama</span></div>
+                    <figure class="halftone"><img src="assets/img/projects/pfas-assistant.svg" alt="Illustration of the Portal Assistant open on the side of a company portal"></figure>
+                    <p class="caption"><b>Above:</b> the assistant docked on the portal. Illustration, since the portal itself is internal.</p>
+                    <div class="cols-2">
+                        <p>Ask it who handles leave, or where a policy lives, and it searches a cached index of the portal's units, staff directory, calendar, news and documents. It picks the twelve most relevant snippets and hands them to a Llama 3.1 model running under Ollama on the same machine.</p>
+                        <p>Words like "staff", "people" and "colleague" map to the same records, so nobody has to phrase a question perfectly. Talha also built a widget other pages can embed, and added speech-to-text so people can simply ask out loud.</p>
                     </div>
-                    <div class="col-lg-7 content">
-                        <h3>Full-stack .NET developer who now spends most of the time on AI automation.</h3>
-                        <br />
-                        <p>
-                            I have four years of experience with ASP.NET Core, C#, React, SQL Server and Azure. Lately most of my work is AI automation: chatbots that answer from a company's own data, agents that do repetitive work, and tools that connect language models to real systems. I like running models locally where I can, so private data stays on the company's own server.
-                        </p>
-                        <p>
-                            Day to day I build APIs, real-time features with SignalR, and authentication systems. I was also a teaching assistant at PUCIT for two years, and I'm comfortable following a messy bug all the way to its cause.
-                        </p>
-                        <ul>
-                            <li><i class="bi bi-check2-all"></i>.NET: ASP.NET Core APIs, Entity Framework Core, SignalR, Identity Server and SSO.</li>
-                            <li><i class="bi bi-check2-all"></i>AI: chatbots, retrieval over your documents (RAG), local models with Ollama, and Claude and Gemini APIs.</li>
-                            <li><i class="bi bi-check2-all"></i>Frontend: React with TypeScript, and Angular.</li>
-                            <li><i class="bi bi-check2-all"></i>Data and cloud: SQL Server, Snowflake to SQL pipelines in Azure Data Factory, Azure deployments.</li>
-                            <li><i class="bi bi-check2-all"></i>Older work: PHP, Magento and WordPress sites for U.S. clients, and freelance projects around the world.</li>
-                        </ul>
-                    </div>
+                    <button class="more" type="button" data-open="p-pfas">Full story <span class="arrow">&rarr;</span></button>
 
-                </div>
-
-            </div>
-
-        </section><!-- /About Section -->
-        <!-- Experience Section -->
-        <section id="experience" class="experience section light-background">
-
-            <div class="container section-title" data-aos="fade-up">
-                <h2>Experience</h2>
-            </div>
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-                <div class="row gy-4">
-
-                    <div class="col-lg-7">
-                        <div class="exp-item">
-                            <h4>Full Stack .NET Developer, Nexius</h4>
-                            <span class="exp-meta">Lahore, Pakistan &middot; Oct 2023 to present</span>
-                            <ul>
-                                <li>Designed and built REST APIs in ASP.NET Core for several internal services and client-facing apps.</li>
-                                <li>Built real-time task status updates with SignalR and WebSockets.</li>
-                                <li>Tracked down and fixed a long-standing Identity Server SSO problem that was blocking logins across connected systems.</li>
-                                <li>Designed SQL Server databases with Entity Framework Core and tuned slow queries.</li>
-                                <li>Built reusable React and TypeScript components, including Quill and Markdown editors.</li>
-                                <li>Added Husky pre-commit hooks, ESLint and Prettier, which cut down the fixes needed after code review.</li>
-                                <li>Worked with product managers, QA and DevOps to ship features on Azure.</li>
-                            </ul>
-                        </div>
-                        <div class="exp-item">
-                            <h4>Teaching Assistant, PUCIT</h4>
-                            <span class="exp-meta">Lahore, Pakistan &middot; 2020 to 2022</span>
-                            <ul>
-                                <li>Ran labs for 200+ students in Data Structures, OOP and Computer Networks.</li>
-                                <li>Gave lectures, graded assignments and mentored students one to one.</li>
-                            </ul>
-                        </div>
-                        <div class="exp-item">
-                            <h4>B.Sc. Information Technology, PUCIT</h4>
-                            <span class="exp-meta">Punjab University College of Information Technology &middot; 2018 to 2022</span>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-5">
-                        <div class="exp-item skills">
-                            <h4>Skills</h4>
-                            <p><strong>Backend:</strong> C#, ASP.NET Core, REST APIs, Entity Framework Core, SignalR / WebSockets, SQL Server, relational and non-relational databases.</p>
-                            <p><strong>AI:</strong> RAG chatbots, Ollama (local models), Claude and Gemini APIs, embeddings, prompt design, speech-to-text.</p>
-                            <p><strong>Frontend:</strong> React (JavaScript and TypeScript), Angular, HTML5, CSS3, Quill and Markdown editors.</p>
-                            <p><strong>Cloud and tools:</strong> Azure (App Services, Data Factory), Snowflake pipelines, Git, CI/CD, Postman, Jira, ClickUp, Notion.</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-        </section><!-- /Experience Section -->
-        <!-- Services Section -->
-        <section id="services" class="services section">
-
-            <!-- Section Title -->
-            <div class="container section-title" data-aos="fade-up">
-                <h2>Services</h2>
-            </div><!-- End Section Title -->
-
-            <div class="container">
-
-                <div class="row gy-4">
-
-                    <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
-                        <div class="icon flex-shrink-0"><i class="bi bi-chat-dots"></i></div>
+                    <div class="second">
                         <div>
-                            <h4 class="title">AI Chatbots & RAG</h4>
-                            <p class="description">A chatbot that answers from your own documents, website or database, with a local or hosted model. I can keep sensitive data off third-party servers when that matters.</p>
+                            <span class="kicker">SaaS &middot; .NET 10</span>
+                            <h3>Shop software where every bug taught a lesson</h3>
+                            <p>SmartSell runs orders, stock and accounts for small shops, each one's data walled off from the rest. Built with a friend; the time-zone bug alone was worth the price of admission.</p>
+                            <button class="more" type="button" data-open="p-smartsell">Read on <span class="arrow">&rarr;</span></button>
                         </div>
-                    </div><!-- End Service Item -->
-
-                    <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
-                        <div class="icon flex-shrink-0"><i class="bi bi-robot"></i></div>
                         <div>
-                            <h4 class="title">Workflow & Sales Automation</h4>
-                            <p class="description">Agents and scripts that take over repetitive work: lead collection, email drafting, notifications, document handling. Anything that sends or spends waits for a person to approve.</p>
+                            <span class="kicker">Security</span>
+                            <h3>The sign-in fault nobody could pin down</h3>
+                            <p>A single sign-on problem had been blocking logins across connected systems for a long time. Talha traced the auth flow end to end and fixed it.</p>
+                            <button class="more" type="button" data-open="p-identity">Read on <span class="arrow">&rarr;</span></button>
                         </div>
-                    </div><!-- End Service Item -->
-
-                    <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
-                        <div class="icon flex-shrink-0"><i class="bi bi-braces"></i></div>
-                        <div>
-                            <h4 class="title">.NET and React Web Apps</h4>
-                            <p class="description">Full-stack applications with ASP.NET Core, SQL Server, and React or Angular on the front. Multi-tenant apps, admin portals and dashboards.</p>
-                        </div>
-                    </div><!-- End Service Item -->
-
-                    <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="400">
-                        <div class="icon flex-shrink-0"><i class="bi bi-shield-lock"></i></div>
-                        <div>
-                            <h4 class="title">APIs, SSO & Access Control</h4>
-                            <p class="description">REST APIs, Identity Server, OAuth2 and OpenID Connect, and role-based permissions. I also debug login and session problems in existing systems.</p>
-                        </div>
-                    </div><!-- End Service Item -->
-
-                    <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="500">
-                        <div class="icon flex-shrink-0"><i class="bi bi-cloud"></i></div>
-                        <div>
-                            <h4 class="title">Azure & Data Pipelines</h4>
-                            <p class="description">Deployments on Azure, and automated pipelines such as Snowflake to SQL Server with Data Factory, so reports stop depending on manual steps.</p>
-                        </div>
-                    </div><!-- End Service Item -->
-
-                    <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="500">
-                        <div class="icon flex-shrink-0"><i class="bi bi-tools"></i></div>
-                        <div>
-                            <h4 class="title">Upgrades & Legacy PHP</h4>
-                            <p class="description">Moving older PHP, Magento and WordPress sites to current versions, fixing bugs, and keeping them running.</p>
-                        </div>
-                    </div><!-- End Service Item -->
-
-                </div>
-
-            </div>
-
-        </section><!-- /Services Section -->
-        <!-- Testimonials Section -->
-        <section id="testimonials" class="testimonials section light-background">
-
-            <!-- Section Title -->
-            <div class="container section-title" data-aos="fade-up">
-                <h2>Reviews</h2>
-                <p>Below are some of the reviews I got on my freelancing platforms and overall maintained a rating of 4.5 out of 5.</p>
-            </div><!-- End Section Title -->
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="swiper init-swiper">
-                    <script type="application/json" class="swiper-config">
-                        {
-                          "loop": true,
-                          "speed": 600,
-                          "autoplay": {
-                            "delay": 5000
-                          },
-                          "slidesPerView": "auto",
-                          "pagination": {
-                            "el": ".swiper-pagination",
-                            "type": "bullets",
-                            "clickable": true
-                          }
-                        }
-                    </script>
-                    <div class="swiper-wrapper">
-
-                        <div class="swiper-slide">
-                            <div class="testimonial-item">
-                                <!--                <img src="assets/img/testimonials/testimonials-1.jpg" loading="lazy" decoding="async" class="testimonial-img" alt="">-->
-                                <h3>Smslon</h3>
-                                <h4>United Kingdom</h4>
-                                <div class="stars">
-                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                                </div>
-                                <p>
-                                    <i class="bi bi-quote quote-icon-left"></i>
-                                    <span>The seller is really nice, he was helping me until the project was able to meet my requirements!</span>
-                                    <i class="bi bi-quote quote-icon-right"></i>
-                                </p>
-                            </div>
-                        </div><!-- End testimonial item -->
-
-                        <div class="swiper-slide">
-                            <div class="testimonial-item">
-                                <h3>Vincent</h3>
-                                <h4>Australia</h4>
-                                <div class="stars">
-                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                                </div>
-                                <p>
-                                    <i class="bi bi-quote quote-icon-left"></i>
-                                    <span>Job done to perfect perfection. Very reasonable, reliable and efficient</span>
-                                    <i class="bi bi-quote quote-icon-right"></i>
-                                </p>
-                            </div>
-                        </div><!-- End testimonial item -->
-
-                        <div class="swiper-slide">
-                            <div class="testimonial-item">
-                                <h3>Pelayori</h3>
-                                <h4>Spain</h4>
-                                <div class="stars">
-                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                                </div>
-                                <p>
-                                    <i class="bi bi-quote quote-icon-left"></i>
-                                    <span>Very good service, app delivered in time.</span>
-                                    <i class="bi bi-quote quote-icon-right"></i>
-                                </p>
-                            </div>
-                        </div><!-- End testimonial item -->
-
                     </div>
-                    <div class="swiper-pagination"></div>
-                </div>
+                </article>
 
-            </div>
-
-        </section><!-- /Testimonials Section -->
-        <!-- Portfolio Section -->
-        <section id="portfolio" class="portfolio section">
-
-            <!-- Section Title -->
-            <div class="container section-title" data-aos="fade-up">
-                <h2>Projects</h2>
-                <p>AI and automation projects first, then enterprise .NET systems, then client websites. Some client names are confidential, so those are described without them. Illustrations are labelled as such. More of my code is on my GitHub profile.</p>
-            </div><!-- End Section Title -->
-
-            <div class="container">
-
-                <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-
-                    <!--          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">-->
-                    <!--            <li data-filter="*" class="filter-active">All</li>-->
-                    <!--            <li data-filter=".filter-app">App</li>-->
-                    <!--            <li data-filter=".filter-product">Product</li>-->
-                    <!--            <li data-filter=".filter-branding">Branding</li>-->
-                    <!--            <li data-filter=".filter-books">Books</li>-->
-                    <!--          </ul>&lt;!&ndash; End Portfolio Filters &ndash;&gt;-->
-
-                    <div class="row g-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
-
-                        <div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/pfas-assistant.svg" class="img-fluid" alt="PFAS Portal Assistant (AI chatbot)" loading="lazy">
-                                <div class="portfolio-info">
-                                    <h4>PFAS Portal Assistant (AI chatbot)</h4>
-                                    <p>A chatbot inside an internal company portal. It answers from the portal&#x27;s own data using a model that runs on the company&#x27;s server. Tech: ASP.NET Core, Angular, Ollama, SQL Server.</p>
-                                    <a href="assets/img/projects/pfas-assistant.svg" title="PFAS Portal Assistant (AI chatbot)" data-gallery="portfolio-gallery-pfas-assistant" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                    <a href="#" title="More Details" class="details-link" data-bs-toggle="modal" data-bs-target="#projectModalPfasAssistant"><i class="bi bi-link-45deg"></i></a>
-                                    <a href="assets/img/projects/pfas-assistant-flow.svg" title="PFAS Portal Assistant (AI chatbot)" data-gallery="portfolio-gallery-pfas-assistant" class="glightbox d-none"></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/pfas-chatbot.svg" class="img-fluid" alt="PFAS Help Chatbot (standalone RAG bot)" loading="lazy">
-                                <div class="portfolio-info">
-                                    <h4>PFAS Help Chatbot (standalone RAG bot)</h4>
-                                    <p>A self-hosted chatbot that answers questions about the PFAS Portal from a help guide, with citations. Set up on the open-source Bolnee-Chat platform.</p>
-                                    <a href="assets/img/projects/pfas-chatbot.svg" title="PFAS Help Chatbot (standalone RAG bot)" data-gallery="portfolio-gallery-pfas-chatbot" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                    <a href="#" title="More Details" class="details-link" data-bs-toggle="modal" data-bs-target="#projectModalPfasChatbot"><i class="bi bi-link-45deg"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/opportunity-radar.svg" class="img-fluid" alt="Opportunity Radar" loading="lazy">
-                                <div class="portfolio-info">
-                                    <h4>Opportunity Radar</h4>
-                                    <p>Collects remote jobs and freelance leads, scores them, alerts me on Telegram or email and drafts a tailored resume for each. Tech: Python, SQLite.</p>
-                                    <a href="assets/img/projects/opportunity-radar.svg" title="Opportunity Radar" data-gallery="portfolio-gallery-opportunity-radar" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                    <a href="#" title="More Details" class="details-link" data-bs-toggle="modal" data-bs-target="#projectModalRadar"><i class="bi bi-link-45deg"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/tryon.svg" class="img-fluid" alt="Try It On Me (virtual try-on)" loading="lazy">
-                                <div class="portfolio-info">
-                                    <h4>Try It On Me (virtual try-on)</h4>
-                                    <p>Pick an outfit on any store page and see it on your own photo. A Chrome extension plus a small local server calling an AI try-on model.</p>
-                                    <a href="assets/img/projects/tryon.svg" title="Try It On Me (virtual try-on)" data-gallery="portfolio-gallery-tryon" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                    <a href="#" title="More Details" class="details-link" data-bs-toggle="modal" data-bs-target="#projectModalTryOn"><i class="bi bi-link-45deg"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/pms-thumb.svg" class="img-fluid" alt="PMS Thumbnail">
-                                <div class="portfolio-info">
-                                    <h4>PMS (Project Management System)</h4>
-                                    <p>Kanboard-based PMS extended for hiring/interview workflows with interview scheduling, artifacts (OneDrive/Drive), and automated notifications. Tech: PHP (Kanboard), MySQL, JSON-RPC, OAuth, Teams/Slack webhooks, FFmpeg, Google Gemini.</p>
-                                    <a href="assets/img/projects/pms-dashboard.webp" title="PMS Dashboard" data-gallery="portfolio-gallery-pms" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                    <a href="#" title="More Details" class="details-link" data-bs-toggle="modal" data-bs-target="#projectModalPms"><i class="bi bi-link-45deg"></i></a>
-                                    <a href="assets/img/projects/pms-workflow.svg" title="PMS Workflow" data-gallery="portfolio-gallery-pms" class="glightbox d-none"></a>
-                                    <a href="assets/img/projects/pms-reports.webp" title="PMS Reports" data-gallery="portfolio-gallery-pms" class="glightbox d-none"></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/loopback-dashboard.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>Loopback Analytics</h4>
-                                    <p>Enterprise analytics platform for internal dashboards and reporting. Tech: ASP.NET Core (.NET), React TypeScript, SignalR/WebSockets, SQL Server, Snowflake, Azure.</p>
-                                    <a href="assets/img/projects/loopback-dashboard.webp" title="Loopback Analytics Dashboard" data-gallery="portfolio-gallery-loopback" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                    <a href="#" title="More Details" class="details-link" data-bs-toggle="modal" data-bs-target="#projectModalLoopback"><i class="bi bi-link-45deg"></i></a>
-                                    <a href="assets/img/projects/loopback-data-pipeline.webp" title="Loopback Data Pipeline Architecture" data-gallery="portfolio-gallery-loopback" class="glightbox d-none"></a>
-                                    <a href="assets/img/projects/loopback-realtime.webp" title="Loopback Real-time Update Architecture" data-gallery="portfolio-gallery-loopback" class="glightbox d-none"></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/identity-sso-flow.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>Identity Server (Centralized Auth &amp; SSO)</h4>
-                                    <p>Standalone authentication server for centralized identity and seamless SSO across apps. Tech: ASP.NET Core (.NET), Identity Server, OAuth2/OpenID Connect, JWT, SQL Server.</p>
-                                    <a href="assets/img/projects/identity-sso-flow.webp" title="Identity Server SSO Authentication Flow" data-gallery="portfolio-gallery-identity" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                    <a href="#" title="More Details" class="details-link" data-bs-toggle="modal" data-bs-target="#projectModalIdentity"><i class="bi bi-link-45deg"></i></a>
-                                    <a href="assets/img/projects/identity-architecture.webp" title="Identity Server Architecture" data-gallery="portfolio-gallery-identity" class="glightbox d-none"></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/admin-portal-dashboard.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>Administration Portal (User &amp; Access Management)</h4>
-                                    <p>Central portal for user, role, and policy management across systems. Tech: ASP.NET Core (.NET), React TypeScript, SQL Server, RBAC, Claims-based authorization.</p>
-                                    <a href="assets/img/projects/admin-portal-dashboard.webp" title="Administration Portal Dashboard" data-gallery="portfolio-gallery-admin-portal" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                    <a href="#" title="More Details" class="details-link" data-bs-toggle="modal" data-bs-target="#projectModalAdminPortal"><i class="bi bi-link-45deg"></i></a>
-                                    <a href="assets/img/projects/admin-access-control.webp" title="Administration Portal Access Control Model" data-gallery="portfolio-gallery-admin-portal" class="glightbox d-none"></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/smartsell.svg" class="img-fluid" alt="SmartSell (multi-tenant shop management SaaS)" loading="lazy">
-                                <div class="portfolio-info">
-                                    <h4>SmartSell (multi-tenant shop management SaaS)</h4>
-                                    <p>Orders, inventory, customers, accounts and reports for small shops, with each shop&#x27;s data kept separate. Built with a friend. Tech: .NET 10, React, PostgreSQL.</p>
-                                    <a href="assets/img/projects/smartsell.svg" title="SmartSell (multi-tenant shop management SaaS)" data-gallery="portfolio-gallery-smartsell" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                    <a href="#" title="More Details" class="details-link" data-bs-toggle="modal" data-bs-target="#projectModalSmartSell"><i class="bi bi-link-45deg"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/inventoryhub.svg" class="img-fluid" alt="InventoryHub (IT asset management)" loading="lazy">
-                                <div class="portfolio-info">
-                                    <h4>InventoryHub (IT asset management)</h4>
-                                    <p>Self-hosted IT asset and stock tracker with role permissions, an encrypted credentials vault and an audit log. Tech: ASP.NET Core 10, React 19.</p>
-                                    <a href="assets/img/projects/inventoryhub.svg" title="InventoryHub (IT asset management)" data-gallery="portfolio-gallery-inventoryhub" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                    <a href="#" title="More Details" class="details-link" data-bs-toggle="modal" data-bs-target="#projectModalInventoryHub"><i class="bi bi-link-45deg"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/tcs.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>The Cabinet Savers</h4>
-                                    <p>As the name is suggesting, they deal in cabinets and doors. It is a U.S based website. For more details, click it!</p>
-                                    <a href="assets/img/projects/tcs.webp" title="The Cabinet Saver" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/affordable.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>Affordable</h4>
-                                    <p>They make customized cabinets and almirahs as per the client requirements.</p>
-                                    <a href="assets/img/projects/affordable.webp" title="Affordable" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/Blueally.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>BlueAlly</h4>
-                                    <p>They sell multiple online and digital items. Click to get more details.</p>
-                                    <a href="assets/img/projects/Blueally.webp" title="BlueAlly" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/knfilters.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>K&N Filters</h4>
-                                    <p>
-                                        They deal in different parts of cars and bikes. Their items are very well known all over the world
-                                        specially their filters and oils. I provide services to their websites and also upgraded it to the latest php
-                                        and magento.
-                                    </p>
-                                    <a href="assets/img/projects/knfilters.webp" title="K&N Filters" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/lcf.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>Log Furniture</h4>
-                                    <p>This is a furniture e-commerce store. Please click on the link for more details.</p>
-                                    <a href="assets/img/projects/lcf.webp" title="Log Furniture" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/wcf.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>Woodland</h4>
-                                    <p>This is a furniture e-commerce store. Please click on the link for more details.</p>
-                                    <a href="assets/img/projects/wcf.webp" title="Woodland" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/sdbullion.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>SDBullion</h4>
-                                    <p>It is a US based company having multiple stores. Please check the link for more details.</p>
-                                    <a href="assets/img/projects/sdbullion.webp" title="SDBullion" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-<div class="col-lg-3 col-md-6 portfolio-item isotope-item">
-                            <div class="portfolio-content h-100">
-                                <img src="assets/img/projects/vvs.webp" class="img-fluid" alt="">
-                                <div class="portfolio-info">
-                                    <h4>VVS</h4>
-                                    <p>It is a US based company which sells sanitary items. I with my team made this website from scratch.</p>
-                                    <a href="assets/img/projects/vvs.webp" title="App 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                                </div>
-                            </div>
-                        </div><!-- End Portfolio Item -->
-
-                    </div><!-- End Portfolio Container -->
-
-                </div>
-
-            </div>
-
-        </section><!-- /Portfolio Section -->
-
-        <div class="modal fade project-modal" id="projectModalLoopback" tabindex="-1" aria-labelledby="projectModalLoopbackLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="projectModalLoopbackLabel">Loopback Analytics</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>Enterprise analytics platform designed to power internal dashboards and reporting workflows, integrating Snowflake pipelines, real-time updates, and optimized SQL models.</p>
-                        <h6>Key Contributions</h6>
-                        <ul>
-                            <li>Built ASP.NET Core Web APIs for analytics and reporting workflows.</li>
-                            <li>Automated Snowflake to SQL Server pipelines via Azure Data Factory.</li>
-                            <li>Implemented real-time dashboard updates using SignalR and WebSockets.</li>
-                            <li>Optimized SQL models and high-volume query performance.</li>
-                            <li>Standardized quality with ESLint, Prettier, and Git hooks.</li>
+                <aside class="side">
+                    <div>
+                        <h3>By the numbers</h3>
+                        <ul class="numbers">
+                            <li><span>Years shipping .NET</span><b>4<i>+</i></b></li>
+                            <li><span>Systems in the index</span><b>10</b></li>
+                            <li><span>Students taught as a TA</span><b>200<i>+</i></b></li>
+                            <li><span>Freelance rating</span><b>4.5<i>/5</i></b></li>
                         </ul>
-                        <p><strong>Technology Stack:</strong> ASP.NET Core, React, TypeScript, SignalR/WebSockets, SQL Server, Snowflake, Azure Data Factory, Azure Cloud</p>
-                        <p><strong>Tags:</strong> .NET, ASP.NET Core, React, TypeScript, Azure, SignalR, Data Engineering, Analytics</p>
-                        <p><strong>Highlights:</strong> Real-time dashboards, automated cloud data pipelines</p>
-                        <div class="project-modal-gallery">
-                            <a href="assets/img/projects/loopback-dashboard.webp" data-gallery="project-modal-loopback" class="glightbox"><img src="assets/img/projects/loopback-dashboard.webp" loading="lazy" decoding="async" alt="Loopback Dashboard"></a>
-                            <a href="assets/img/projects/loopback-data-pipeline.webp" data-gallery="project-modal-loopback" class="glightbox"><img src="assets/img/projects/loopback-data-pipeline.webp" loading="lazy" decoding="async" alt="Loopback Data Pipeline"></a>
-                            <a href="assets/img/projects/loopback-realtime.webp" data-gallery="project-modal-loopback" class="glightbox"><img src="assets/img/projects/loopback-realtime.webp" loading="lazy" decoding="async" alt="Loopback Realtime"></a>
-                        </div>
                     </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="modal fade project-modal" id="projectModalIdentity" tabindex="-1" aria-labelledby="projectModalIdentityLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="projectModalIdentityLabel">Identity Server (Centralized Authentication &amp; SSO)</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>Standalone authentication and authorization server enabling centralized identity management and seamless SSO across internal applications.</p>
-                        <h6>Key Contributions</h6>
-                        <ul>
-                            <li>Developed a standalone Identity Server for multi-application authentication.</li>
-                            <li>Implemented Single Sign-On with consistent session handling.</li>
-                            <li>Resolved a long-standing SSO reliability issue with deep auth flow tracing.</li>
-                            <li>Standardized auth integration across multiple clients.</li>
-                            <li>Improved security and stability with enhanced logging and debugging.</li>
+                    <figure class="portrait">
+                        <div class="halftone"><img src="assets/img/talha2.webp" alt="Muhammad Talha Hameed Khan" loading="lazy"></div>
+                        <figcaption class="caption"><b>Fig. 1</b> The author, on a day off.</figcaption>
+                    </figure>
+                    <div>
+                        <h3>Inside</h3>
+                        <ul class="inside">
+                            <li><a href="#work"><span>Ten systems, indexed</span><span>A2</span></a></li>
+                            <li><a href="#corrections"><span>Bugs found and fixed</span><span>A3</span></a></li>
+                            <li><a href="#career"><span>Career, in brief</span><span>B1</span></a></li>
+                            <li><a href="#classifieds"><span>Work I take on</span><span>B2</span></a></li>
+                            <li><a href="#desk"><span>How to reach me</span><span>C1</span></a></li>
                         </ul>
-                        <p><strong>Technology Stack:</strong> ASP.NET Core, Identity Server, OAuth2, OpenID Connect, JWT, SQL Server, .NET Authentication Middleware</p>
-                        <p><strong>Tags:</strong> .NET, ASP.NET Core, Authentication, SSO, OAuth2</p>
-                        <p><strong>Highlights:</strong> SSO authentication system</p>
-                        <div class="project-modal-gallery">
-                            <a href="assets/img/projects/identity-sso-flow.webp" data-gallery="project-modal-identity" class="glightbox"><img src="assets/img/projects/identity-sso-flow.webp" loading="lazy" decoding="async" alt="Identity SSO Flow"></a>
-                            <a href="assets/img/projects/identity-architecture.webp" data-gallery="project-modal-identity" class="glightbox"><img src="assets/img/projects/identity-architecture.webp" loading="lazy" decoding="async" alt="Identity Architecture"></a>
-                        </div>
                     </div>
-                </div>
+                </aside>
             </div>
-        </div>
 
-        <div class="modal fade project-modal" id="projectModalAdminPortal" tabindex="-1" aria-labelledby="projectModalAdminPortalLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="projectModalAdminPortalLabel">Administration Portal (User &amp; Access Management System)</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>Centralized admin interface to manage users, permissions, and access policies across applications with secure identity integration.</p>
-                        <h6>Key Contributions</h6>
-                        <ul>
-                            <li>Built an administration portal for user and access lifecycle management.</li>
-                            <li>Implemented role-based and property-based access control.</li>
-                            <li>Enabled dynamic user attributes to drive feature access.</li>
-                            <li>Designed scalable workflows for user create, update, and maintenance.</li>
-                            <li>Integrated securely with Identity Server for provisioning and authorization.</li>
-                        </ul>
-                        <p><strong>Technology Stack:</strong> ASP.NET Core, React, TypeScript, SQL Server, RBAC, Claims-Based Authorization, Identity Server Integration</p>
-                        <p><strong>Tags:</strong> .NET, ASP.NET Core, React, TypeScript, RBAC</p>
-                        <p><strong>Highlights:</strong> Enterprise access management</p>
-                        <div class="project-modal-gallery">
-                            <a href="assets/img/projects/admin-portal-dashboard.webp" data-gallery="project-modal-admin" class="glightbox"><img src="assets/img/projects/admin-portal-dashboard.webp" loading="lazy" decoding="async" alt="Admin Portal Dashboard"></a>
-                            <a href="assets/img/projects/admin-access-control.webp" data-gallery="project-modal-admin" class="glightbox"><img src="assets/img/projects/admin-access-control.webp" loading="lazy" decoding="async" alt="Admin Access Control"></a>
-                        </div>
-                    </div>
+            <!-- ================= A2 the index ================= -->
+            <section class="section" id="work" aria-labelledby="work-h">
+                <div class="sec-head">
+                    <span class="pg">A2</span>
+                    <h2 id="work-h">The index</h2>
+                    <p>Ten systems I built or had a hand in. Hover a row for a picture, open it for the full story.</p>
                 </div>
-            </div>
-        </div>
 
-        <div class="modal fade project-modal" id="projectModalPms" tabindex="-1" aria-labelledby="projectModalPmsLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="projectModalPmsLabel">PMS (Project Management System)</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>PMS is a Kanboard-based project and workflow management system that we extended for a hiring/interview workflow. It supports Kanban boards for tickets/tasks, structured candidate/job tracking, interview scheduling per ticket, centralized interview artifacts (OneDrive/Drive), and automated notifications. I worked on custom plugins and theme-level enhancements including an interview/events module, user-specific notification rules, Microsoft Teams/Slack notifications, performance improvements for board drag-and-drop and lazy-loaded task details, and a custom API layer to create/update/sync tickets with external systems while logging requests and handling rich HTML content with embedded images.</p>
-                        <h6>Key Contributions</h6>
-                        <ul>
-                            <li>Customized Kanboard into an internal PMS with hiring/interview workflow features.</li>
-                            <li>Built an interview/events module per ticket with filters (date range, call/round position, technology multi-select) and project-level views.</li>
-                            <li>Implemented automated notifications (email + Teams/Slack) including interview reminders and assignee targeting.</li>
-                            <li>Added OneDrive/Google Drive integrations for interview artifacts, plus video-to-audio conversion via FFmpeg and upload verification.</li>
-                            <li>Integrated Google Gemini to generate description summaries, transcript summaries, and a final consolidated interview-feedback summary.</li>
-                            <li>Extended the JSON-RPC API for task creation/update/sync with request logging, pagination support, and base64 image extraction/storage.</li>
-                        </ul>
-                        <p><strong>Technology Stack:</strong> PHP (Kanboard), Composer, MySQL, Kanboard plugins/themes, JSON-RPC API, OAuth (Google/Microsoft), Microsoft Teams/Slack webhooks, SMTP email, OneDrive + Google Drive APIs, FFmpeg, Google Gemini API, JavaScript, CSS</p>
-                        <p><strong>Tags:</strong> PHP, Kanboard, MySQL, Integrations, OAuth, JSON-RPC, Webhooks, FFmpeg, Gemini, Performance</p>
-                        <p><strong>Highlights:</strong> Hiring workflow automation, interview scheduling, artifact integrations, sync-friendly API</p>
-                        <div class="project-modal-gallery">
-                            <a href="assets/img/projects/pms-dashboard.webp" data-gallery="project-modal-pms" class="glightbox"><img src="assets/img/projects/pms-dashboard.webp" loading="lazy" decoding="async" alt="PMS Dashboard"></a>
-                            <a href="assets/img/projects/pms-workflow.svg" data-gallery="project-modal-pms" class="glightbox"><img src="assets/img/projects/pms-workflow.svg" loading="lazy" decoding="async" alt="PMS Workflow"></a>
-                            <a href="assets/img/projects/pms-reports.webp" data-gallery="project-modal-pms" class="glightbox"><img src="assets/img/projects/pms-reports.webp" loading="lazy" decoding="async" alt="PMS Reports"></a>
-                        </div>
-                    </div>
+                <div class="ix" role="list">
+                    <div class="ix-head" aria-hidden="true"><span>No.</span><span>Project</span><span>Desk</span><span>Set in</span><span></span></div>
+
+                    <button class="ix-row" role="listitem" type="button" data-open="p-pfas" data-img="assets/img/projects/pfas-assistant-flow.svg">
+                        <span class="n">01</span>
+                        <span class="t"><b>PFAS Portal Assistant</b><span>Answers staff questions from the portal's own data, with an on-prem model.</span></span>
+                        <span class="d">Applied AI</span>
+                        <span class="s">ASP.NET Core, Angular, Ollama</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-chatbot" data-img="assets/img/projects/pfas-chatbot.svg">
+                        <span class="n">02</span>
+                        <span class="t"><b>PFAS Help Chatbot</b><span>A standalone bot that answers from a help guide I wrote, and cites it.</span></span>
+                        <span class="d">Applied AI</span>
+                        <span class="s">RAG, Bolnee-Chat</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-radar" data-img="assets/img/projects/opportunity-radar.svg">
+                        <span class="n">03</span>
+                        <span class="t"><b>Opportunity Radar</b><span>Finds and scores remote work, drafts a CV per lead, sends nothing on its own.</span></span>
+                        <span class="d">Automation</span>
+                        <span class="s">Python, SQLite, Telegram</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-tryon" data-img="assets/img/projects/tryon.svg">
+                        <span class="n">04</span>
+                        <span class="t"><b>Try It On Me</b><span>See clothes from any online store on your own photo.</span></span>
+                        <span class="d">Generative AI</span>
+                        <span class="s">Node.js, Chrome extension</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-pms" data-img="assets/img/projects/pms-dashboard.webp">
+                        <span class="n">05</span>
+                        <span class="t"><b>PMS hiring workflow</b><span>Interviews scheduled, recorded, summarised by Gemini and announced in Teams.</span></span>
+                        <span class="d">Automation</span>
+                        <span class="s">PHP, Gemini, FFmpeg</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-smartsell" data-img="assets/img/projects/smartsell.svg">
+                        <span class="n">06</span>
+                        <span class="t"><b>SmartSell</b><span>Multi-tenant shop management: orders, stock, customers, accounts.</span></span>
+                        <span class="d">SaaS</span>
+                        <span class="s">.NET 10, React, PostgreSQL</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-loopback" data-img="assets/img/projects/loopback-dashboard.webp">
+                        <span class="n">07</span>
+                        <span class="t"><b>Loopback Analytics</b><span>Live dashboards, and Snowflake to SQL Server pipelines on Azure.</span></span>
+                        <span class="d">Data</span>
+                        <span class="s">ASP.NET Core, SignalR, Azure</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-identity" data-img="assets/img/projects/identity-sso-flow.webp">
+                        <span class="n">08</span>
+                        <span class="t"><b>Identity Server</b><span>One sign-in for several apps, and the SSO fault I fixed.</span></span>
+                        <span class="d">Security</span>
+                        <span class="s">OAuth2, OIDC, JWT</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-admin" data-img="assets/img/projects/admin-portal-dashboard.webp">
+                        <span class="n">09</span>
+                        <span class="t"><b>Administration Portal</b><span>Users, roles and per-user switches across applications.</span></span>
+                        <span class="d">Access</span>
+                        <span class="s">ASP.NET Core, React, RBAC</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-inventory" data-img="assets/img/projects/inventoryhub.svg">
+                        <span class="n">10</span>
+                        <span class="t"><b>InventoryHub</b><span>IT assets and spares, with an encrypted vault and an audit log.</span></span>
+                        <span class="d">Tools</span>
+                        <span class="s">ASP.NET Core 10, React 19</span>
+                        <span class="r">Read</span>
+                    </button>
                 </div>
-            </div>
-        </div>
 
-        <div class="modal fade project-modal" id="projectModalPfasAssistant" tabindex="-1" aria-labelledby="projectModalPfasAssistantLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="projectModalPfasAssistantLabel">PFAS Portal Assistant (AI chatbot)</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>A chatbot built into an internal company portal. It answers staff questions from the portal&#x27;s own data, using a language model that runs on the company&#x27;s own server, so nothing is sent to a third party.</p>
-                        <h6>What I did</h6>
-                        <ul>
-                            <li>Built the floating Portal Assistant and an embeddable chat widget that can sit on other pages.</li>
-                            <li>Wrote the retrieval layer. Portal data (units, projects, staff directory, calendar, announcements, news, courses, documents) becomes short snippets, cached for five minutes. The best twelve for each question go to the model.</li>
-                            <li>Added synonym handling, so &quot;staff&quot;, &quot;people&quot; and &quot;colleague&quot; all find the same records.</li>
-                            <li>Kept private areas (tickets, expense claims, approvals, users) out of what the assistant can see.</li>
-                            <li>Added speech-to-text for the assistants, and did optimisation and batch processing work.</li>
-                            <li>The portal also has Ask PFAS, a chat over uploaded policy documents that uses local embeddings and the same model server.</li>
-                        </ul>
-                        <p><strong>Technology Stack:</strong> ASP.NET Core, Angular, SQL Server, Ollama (Llama 3.1 8B for chat, nomic-embed-text for embeddings), IIS</p>
-                        <p><strong>Tags:</strong> .NET, Angular, LLM, RAG, Ollama, Chatbot</p>
-                        <div class="project-modal-gallery">
-                            <a href="assets/img/projects/pfas-assistant.svg" data-gallery="project-modal-pfas-assistant" class="glightbox"><img src="assets/img/projects/pfas-assistant.svg" alt="PFAS Portal Assistant (AI chatbot)" loading="lazy"></a>
-                            <a href="assets/img/projects/pfas-assistant-flow.svg" data-gallery="project-modal-pfas-assistant" class="glightbox"><img src="assets/img/projects/pfas-assistant-flow.svg" alt="PFAS Portal Assistant (AI chatbot)" loading="lazy"></a>
-                        </div>
-                        <p class="small text-muted mt-3">The images are illustrations of the design, not screenshots, because the portal is internal.</p>
-                    </div>
+                <div class="peek" aria-hidden="true"><img src="assets/img/projects/pfas-assistant.svg" alt=""></div>
+
+                <div class="also">
+                    <h3>Also printed<small>E-commerce for U.S. clients, in PHP, Magento and WordPress. Click a name for a screenshot.</small></h3>
+                    <p>
+                        <a href="assets/img/projects/knfilters.webp" target="_blank" rel="noopener">K&amp;N Filters</a><span class="sep">/</span>
+                        <a href="assets/img/projects/sdbullion.webp" target="_blank" rel="noopener">SDBullion</a><span class="sep">/</span>
+                        <a href="assets/img/projects/vvs.webp" target="_blank" rel="noopener">VVS</a><span class="sep">/</span>
+                        <a href="assets/img/projects/Blueally.webp" target="_blank" rel="noopener">BlueAlly</a><span class="sep">/</span>
+                        <a href="assets/img/projects/tcs.webp" target="_blank" rel="noopener">The Cabinet Savers</a><span class="sep">/</span>
+                        <a href="assets/img/projects/affordable.webp" target="_blank" rel="noopener">Affordable</a><span class="sep">/</span>
+                        <a href="assets/img/projects/lcf.webp" target="_blank" rel="noopener">Log Furniture</a><span class="sep">/</span>
+                        <a href="assets/img/projects/wcf.webp" target="_blank" rel="noopener">Woodland</a>
+                    </p>
                 </div>
-            </div>
-        </div>
+            </section>
 
-        <div class="modal fade project-modal" id="projectModalPfasChatbot" tabindex="-1" aria-labelledby="projectModalPfasChatbotLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="projectModalPfasChatbotLabel">PFAS Help Chatbot (standalone RAG bot)</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>A standalone chatbot that answers questions about the PFAS Portal from a written help guide. It is set up on Bolnee-Chat, an open-source self-hosted RAG chatbot platform by Aniket Wathore. I did not build the platform.</p>
-                        <h6>What I did</h6>
-                        <ul>
-                            <li>Wrote the PFAS Portal help guide the bot answers from: every page, who can see it, and how to log in.</li>
-                            <li>Prepared the knowledge base and set up the bot, so it answers only from that guide and cites the source.</li>
-                            <li>Embeds on a site with a two-line snippet.</li>
-                        </ul>
-                        <p><strong>Technology Stack:</strong> Bolnee-Chat (Node, SQLite), any OpenAI-compatible model or a local Ollama model</p>
-                        <p><strong>Tags:</strong> RAG, Chatbot, Self-hosted, Knowledge base</p>
-                        <div class="project-modal-gallery">
-                            <a href="assets/img/projects/pfas-chatbot.svg" data-gallery="project-modal-pfas-chatbot" class="glightbox"><img src="assets/img/projects/pfas-chatbot.svg" alt="PFAS Help Chatbot (standalone RAG bot)" loading="lazy"></a>
-                        </div>
-                        <p class="small text-muted mt-3">The images are illustrations, not screenshots.</p>
-                    </div>
+            <!-- ================= A3 corrections ================= -->
+            <section class="section" id="corrections" aria-labelledby="corr-h">
+                <div class="sec-head">
+                    <span class="pg">A3</span>
+                    <h2 id="corr-h">Corrections</h2>
+                    <p>Newspapers print their mistakes. Software ships with them. These are some I found and fixed.</p>
                 </div>
-            </div>
-        </div>
-
-        <div class="modal fade project-modal" id="projectModalRadar" tabindex="-1" aria-labelledby="projectModalRadarLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="projectModalRadarLabel">Opportunity Radar</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="corrections">
+                    <div class="intro">
+                        <h3>Bugs, found and fixed</h3>
+                        <p>Most of these looked small from the outside and took real digging on the inside. Each one is in the commit history.</p>
+                        <p>If your system has a bug that "only happens sometimes", this is the column I'd like to add it to.</p>
                     </div>
-                    <div class="modal-body">
-                        <p>A small self-hosted system that finds remote jobs and freelance leads, filters out the junk, scores what is left, and tracks the work from proposal to invoice.</p>
-                        <h6>What I did</h6>
-                        <ul>
-                            <li>Collects leads from permitted sources and drops expired, duplicate and suspicious listings.</li>
-                            <li>Scores each lead with a breakdown you can read, and alerts me on Telegram or email.</li>
-                            <li>Kanban board per lead type, from draft proposal to signed contract, invoice, cash received and margin.</li>
-                            <li>Generates a tailored resume and cover letter per lead from my own CV. It only reorders and emphasises what is already there, and nothing is sent until I confirm.</li>
-                            <li>Status: the MVP is done and 46 automated tests pass. The live source connectors have not been run against the real APIs yet.</li>
-                        </ul>
-                        <p><strong>Technology Stack:</strong> Python 3.11, SQLite, web UI with kanban board, Telegram and SMTP alerts, optional read-only MCP connector</p>
-                        <p><strong>Tags:</strong> Python, Automation, Scoring, Workflow</p>
-                        <div class="project-modal-gallery">
-                            <a href="assets/img/projects/opportunity-radar.svg" data-gallery="project-modal-opportunity-radar" class="glightbox"><img src="assets/img/projects/opportunity-radar.svg" alt="Opportunity Radar" loading="lazy"></a>
-                        </div>
-                        <p class="small text-muted mt-3">The image is an illustration, not a screenshot.</p>
-                    </div>
+                    <ol>
+                        <li><b>Sign-in, Identity Server.</b> A long-standing SSO fault was blocking logins across connected apps. Traced through the whole auth flow and fixed.</li>
+                        <li><b>Clocks, SmartSell.</b> Times showed five hours early and delivery dates drifted every time a form was saved. The cause was UTC and time-zone handling between the API and the UI.</li>
+                        <li><b>Dashboards, SmartSell.</b> Draft orders were being counted as overdue and as money owed. The KPI rules now follow the real order states.</li>
+                        <li><b>Missing rows, SmartSell.</b> Lists quietly stopped at 100 records. Pagination added, so nothing disappears.</li>
+                        <li><b>Stock, SmartSell.</b> Adjusting a stock count wiped the reorder level to zero. It no longer touches it.</li>
+                        <li><b>Broken button, SmartSell.</b> "Add product" from a vendor page called <code>PUT /products/undefined</code> and failed. Fixed.</li>
+                        <li><b>Jumpy screens, SmartSell.</b> The first click was sometimes ignored and the app polled the server far too often. Both sorted.</li>
+                        <li><b>Privacy, SmartSell.</b> Bank account numbers are now masked and user creation is stricter.</li>
+                    </ol>
                 </div>
-            </div>
-        </div>
+            </section>
 
-        <div class="modal fade project-modal" id="projectModalTryOn" tabindex="-1" aria-labelledby="projectModalTryOnLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="projectModalTryOnLabel">Try It On Me (virtual try-on)</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>A virtual try-on tool. Pick clothing images on a store page and see them on your own photo.</p>
-                        <h6>What I did</h6>
-                        <ul>
-                            <li>Chrome extension: click the icon on a product page, or right-click any image and choose &quot;Try this on me&quot;.</li>
-                            <li>A small local server keeps the API key private, downloads the store images and sends them to Pruna AI&#x27;s try-on model.</li>
-                            <li>Combine up to 11 images (for example a shirt and trousers) in one result.</li>
-                            <li>Only the portal and the extension can call the server, so other websites cannot use the key.</li>
-                        </ul>
-                        <p><strong>Technology Stack:</strong> Node.js, Chrome extension, Pruna AI p-image-try-on</p>
-                        <p><strong>Tags:</strong> AI, Chrome extension, Node.js, Image generation</p>
-                        <div class="project-modal-gallery">
-                            <a href="assets/img/projects/tryon.svg" data-gallery="project-modal-tryon" class="glightbox"><img src="assets/img/projects/tryon.svg" alt="Try It On Me (virtual try-on)" loading="lazy"></a>
-                        </div>
-                        <p class="small text-muted mt-3">The image is an illustration, not a screenshot.</p>
-                    </div>
+            <!-- ================= B1 career ================= -->
+            <section class="section" id="career" aria-labelledby="career-h">
+                <div class="sec-head">
+                    <span class="pg">B1</span>
+                    <h2 id="career-h">Career, in brief</h2>
+                    <p>Where I've worked, what I did there, and the tools I reach for.</p>
                 </div>
-            </div>
-        </div>
-
-        <div class="modal fade project-modal" id="projectModalSmartSell" tabindex="-1" aria-labelledby="projectModalSmartSellLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="projectModalSmartSellLabel">SmartSell (multi-tenant shop management SaaS)</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>A multi-tenant SaaS for small shops. I built it with a friend: about 55 of the commits are mine.</p>
-                        <h6>What I did</h6>
-                        <ul>
-                            <li>Layered .NET 10 API (Api, Application, Domain, Infrastructure) with a React 18 and TypeScript client.</li>
-                            <li>Tenant isolation through a TenantId on every table and EF Core query filters. JWT auth, subscription plans, locations and audit fields.</li>
-                            <li>Customer 360 view: purchase history, balance, notes, follow-up flags.</li>
-                            <li>Fixed times showing five hours early and delivery dates drifting on save, by sorting out UTC and time-zone handling across the API and UI.</li>
-                            <li>Fixed dashboard KPIs that counted drafts as overdue, lists that silently cut off at 100 rows, and &quot;Adjust stock&quot; wiping the reorder level.</li>
-                            <li>Fixed a bug where adding a product from a vendor page called PUT /products/undefined, and tightened user creation and bank-account masking.</li>
-                        </ul>
-                        <p><strong>Technology Stack:</strong> .NET 10, ASP.NET Core, EF Core, React 18, TypeScript, Vite, SQL Server (dev), PostgreSQL (prod), Docker</p>
-                        <p><strong>Tags:</strong> .NET, React, SaaS, Multi-tenant, EF Core</p>
-                        <div class="project-modal-gallery">
-                            <a href="assets/img/projects/smartsell.svg" data-gallery="project-modal-smartsell" class="glightbox"><img src="assets/img/projects/smartsell.svg" alt="SmartSell (multi-tenant shop management SaaS)" loading="lazy"></a>
-                        </div>
-                        <p class="small text-muted mt-3">The image is an illustration of the architecture, not a screenshot.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="modal fade project-modal" id="projectModalInventoryHub" tabindex="-1" aria-labelledby="projectModalInventoryHubLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="projectModalInventoryHubLabel">InventoryHub (IT asset management)</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>A self-hosted system for tracking IT assets and spares, in the spirit of Snipe-IT.</p>
-                        <h6>What I did</h6>
-                        <ul>
-                            <li>Assets with statuses, check-out and check-in, history, warranty dates and CSV export. Quantity-tracked stock with low-stock alerts.</li>
-                            <li>Credentials, Wi-Fi and printer logins encrypted at rest. Revealing a password needs its own permission and is logged.</li>
-                            <li>Role-based access with a permission matrix, plus extra grants per user. Every API endpoint is permission-protected.</li>
-                            <li>Audit log of every change and sign-in, a command palette, dark mode and a mobile layout.</li>
-                        </ul>
-                        <p><strong>Technology Stack:</strong> ASP.NET Core 10, React 19, TypeScript, Tailwind CSS 4, SQLite</p>
-                        <p><strong>Tags:</strong> .NET, React, RBAC, Self-hosted</p>
-                        <div class="project-modal-gallery">
-                            <a href="assets/img/projects/inventoryhub.svg" data-gallery="project-modal-inventoryhub" class="glightbox"><img src="assets/img/projects/inventoryhub.svg" alt="InventoryHub (IT asset management)" loading="lazy"></a>
-                        </div>
-                        <p class="small text-muted mt-3">The image is an illustration with made-up sample rows, not a screenshot.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact section">
-
-            <!-- Section Title -->
-            <div class="container section-title" data-aos="fade-up">
-                <h2>Contact</h2>
-                <p>If you have any query, You can reach me out at any of the below.</p>
-            </div><!-- End Section Title -->
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="info-wrap" data-aos="fade-up" data-aos-delay="200">
-                    <div class="row gy-5">
-
-                        <div class="col-lg-4">
-                            <div class="info-item d-flex align-items-center">
-                                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                                <div>
-                                    <h3>Address</h3>
-                                    <p>Lahore, Pakistan</p>
-                                </div>
+                <div class="career">
+                    <div class="jobs">
+                        <article class="job">
+                            <div class="when">Oct 2023 &ndash;<br>present</div>
+                            <div>
+                                <h3>Full Stack .NET Developer</h3>
+                                <div class="where">Nexius, Lahore. Full-time.</div>
+                                <ul>
+                                    <li>Designed and built REST APIs in ASP.NET Core for internal services and client-facing apps.</li>
+                                    <li>Built real-time task updates with SignalR and WebSockets.</li>
+                                    <li>Found and fixed the Identity Server SSO fault that was blocking logins.</li>
+                                    <li>Designed SQL Server schemas with EF Core and tuned slow queries.</li>
+                                    <li>Built reusable React and TypeScript components, including Quill and Markdown editors.</li>
+                                    <li>Brought in Husky hooks, ESLint and Prettier, which cut the fixes needed after review.</li>
+                                    <li>Shipped to Azure alongside product, QA and DevOps.</li>
+                                </ul>
                             </div>
-                        </div><!-- End Info Item -->
-
-                        <div class="col-lg-4">
-                            <div class="info-item d-flex align-items-center">
-                                <i class="bi bi-telephone flex-shrink-0"></i>
-                                <div>
-                                    <h3>Call/ Whatsapp<br></h3>
-                                    <p>+923004570032</p>
-                                </div>
+                        </article>
+                        <article class="job">
+                            <div class="when">2020 &ndash; 2022</div>
+                            <div>
+                                <h3>Teaching Assistant</h3>
+                                <div class="where">PUCIT, Lahore.</div>
+                                <ul>
+                                    <li>Ran labs for more than 200 students in Data Structures, OOP and Computer Networks.</li>
+                                    <li>Gave lectures, graded work and mentored students one to one.</li>
+                                </ul>
                             </div>
-                        </div><!-- End Info Item -->
-
-                        <div class="col-lg-4">
-                            <div class="info-item d-flex align-items-center">
-                                <i class="bi bi-envelope flex-shrink-0"></i>
-                                <div>
-                                    <h3>Email</h3>
-                                    <p>talhahameed683@gmail.com</p>
-                                </div>
+                        </article>
+                        <article class="job">
+                            <div class="when">2018 &ndash; 2022</div>
+                            <div>
+                                <h3>B.Sc. Information Technology</h3>
+                                <div class="where">Punjab University College of Information Technology.</div>
                             </div>
-                        </div><!-- End Info Item -->
+                        </article>
+                    </div>
+                    <aside class="tools">
+                        <h3>The toolbox</h3>
+                        <p><b>Backend</b>C#, ASP.NET Core, Entity Framework Core, REST, SignalR, SQL Server, PostgreSQL, Identity Server.</p>
+                        <p><b>AI</b>Retrieval over company data (RAG), Ollama for local models, the Claude and Gemini APIs, embeddings, speech-to-text.</p>
+                        <p><b>Frontend</b>React with TypeScript, Angular, plain HTML and CSS when that is enough.</p>
+                        <p><b>Cloud</b>Azure App Services and Data Factory, Snowflake, Docker, IIS, Git and CI/CD.</p>
+                        <p><b>Earlier</b>PHP, Magento, WordPress.</p>
+                        <a class="cv-link" href="assets/resume/MTalhaDotnetFullStack.pdf" target="_blank" rel="noopener">Download the CV (PDF) &rarr;</a>
+                    </aside>
+                </div>
+            </section>
 
+            <!-- ================= B2 classifieds ================= -->
+            <section class="section" id="classifieds" aria-labelledby="ads-h">
+                <div class="sec-head">
+                    <span class="pg">B2</span>
+                    <h2 id="ads-h">Classifieds</h2>
+                    <p>Work I take on, remotely, during your working hours.</p>
+                </div>
+                <div class="ads">
+                    <div class="ad w2 inv big">
+                        <h3>Wanted: your documents, answered</h3>
+                        <p>A chatbot that answers from your own files, site or database. Local model if the data is sensitive, hosted if it isn't. Built so it can say "I don't know".</p>
+                        <div class="enq">Enquire via <a href="#desk">the desk</a></div>
+                    </div>
+                    <div class="ad">
+                        <h3>Repetitive work, automated</h3>
+                        <p>Leads, emails, notifications, paperwork. Anything that sends or spends waits for a human yes.</p>
+                        <div class="enq">Ref. AUTO</div>
+                    </div>
+                    <div class="ad spot">
+                        <h3>Login broken? SSO flaky?</h3>
+                        <p>Identity Server, OAuth2, OpenID Connect. I'll trace it.</p>
+                        <div class="enq">Ref. AUTH</div>
+                    </div>
+                    <div class="ad">
+                        <h3>.NET &amp; React apps</h3>
+                        <p>ASP.NET Core and SQL Server with React or Angular on top. SaaS, admin portals, dashboards.</p>
+                        <div class="enq">Ref. APPS</div>
+                    </div>
+                    <div class="ad">
+                        <h3>Azure &amp; data pipelines</h3>
+                        <p>Deployments, and pipelines like Snowflake to SQL Server so reports stop needing a person.</p>
+                        <div class="enq">Ref. DATA</div>
+                    </div>
+                    <div class="ad w2">
+                        <h3>Old codebase? Taken over, gently.</h3>
+                        <p>PHP, Magento or older .NET: versions upgraded, bugs fixed, notes left for whoever comes next. Clear updates in English, every step.</p>
+                        <div class="enq">Ref. RESCUE</div>
                     </div>
                 </div>
+            </section>
 
-                <form id="contact-form" action="https://formsubmit.co/ajax/talhahameed683@gmail.com" method="POST" class="php-email-form" data-aos="fade-up" data-aos-delay="300">
-                    <div class="row gy-4">
-                        <div class="col-md-6">
-                            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-                        </div>
+            <!-- ================= B3 letters ================= -->
+            <section class="section" id="letters" aria-labelledby="letters-h">
+                <div class="sec-head">
+                    <span class="pg">B3</span>
+                    <h2 id="letters-h">Letters</h2>
+                    <p>From clients on freelance platforms, where I hold a 4.5 out of 5 rating.</p>
+                </div>
+                <div class="letters">
+                    <figure class="letter">
+                        <blockquote>&ldquo;Job done to perfect perfection. Very reasonable, reliable and efficient.&rdquo;</blockquote>
+                        <figcaption><b>Vincent</b>, Australia</figcaption>
+                    </figure>
+                    <figure class="letter">
+                        <blockquote>&ldquo;The seller is really nice, he was helping me until the project was able to meet my requirements!&rdquo;</blockquote>
+                        <figcaption><b>Smslon</b>, United Kingdom</figcaption>
+                    </figure>
+                    <figure class="letter">
+                        <blockquote>&ldquo;Very good service, app delivered in time.&rdquo;</blockquote>
+                        <figcaption><b>Pelayori</b>, Spain</figcaption>
+                    </figure>
+                </div>
+                <p class="letters-note">Printed as received.</p>
+            </section>
 
-                        <div class="col-md-6">
-                            <input type="email" class="form-control" name="email" placeholder="Your Email" required>
-                        </div>
+            <!-- ================= C1 desk ================= -->
+            <section class="section" id="desk" aria-labelledby="desk-h">
+                <div class="sec-head">
+                    <span class="pg">C1</span>
+                    <h2 id="desk-h">Write to the desk</h2>
+                    <p>A role, a project, or a bug that won't go away. WhatsApp is quickest.</p>
+                </div>
+                <div class="desk">
+                    <div>
+                        <ul class="lines">
+                            <li><a href="https://wa.me/923004570032" target="_blank" rel="noopener"><span class="lab">WhatsApp</span><span class="val">+92 300 457 0032</span><span class="go">&rarr;</span></a></li>
+                            <li><a href="mailto:talhahameed683@gmail.com"><span class="lab">Email</span><span class="val">talhahameed683@gmail.com</span><span class="go">&rarr;</span></a></li>
+                            <li><a href="https://www.linkedin.com/in/muhammadtalhahameed/" target="_blank" rel="noopener"><span class="lab">LinkedIn</span><span class="val">in/muhammadtalhahameed</span><span class="go">&rarr;</span></a></li>
+                            <li><a href="https://github.com/mr-talha" target="_blank" rel="noopener"><span class="lab">GitHub</span><span class="val">github.com/mr-talha</span><span class="go">&rarr;</span></a></li>
+                        </ul>
+                        <p class="desk-note">I'm in Lahore on GMT+5: that's an hour ahead of Dubai, two ahead of Riyadh, and four ahead of Berlin in winter. My working day covers yours.</p>
+                    </div>
 
-                        <div class="col-md-12">
-                            <input type="text" class="form-control" name="subject" placeholder="Subject" required>
-                        </div>
-
-                        <div class="col-md-12">
-                            <textarea class="form-control" name="message" rows="6" placeholder="Message" required></textarea>
-                        </div>
-
+                    <form id="contact-form" class="coupon" action="https://formsubmit.co/ajax/talhahameed683@gmail.com" method="POST">
+                        <h3>Reply coupon</h3>
+                        <p>Fill in, post, and I'll write back.</p>
+                        <div class="f"><label for="f-name">Name</label><input id="f-name" type="text" name="name" autocomplete="name" required></div>
+                        <div class="f"><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email" required></div>
+                        <div class="f"><label for="f-subject">About</label><input id="f-subject" type="text" name="subject" required></div>
+                        <div class="f top"><label for="f-message">Message</label><textarea id="f-message" name="message" required></textarea></div>
                         <input type="hidden" name="_subject" value="New message from portfolio contact form">
                         <input type="hidden" name="_captcha" value="false">
+                        <button class="send" type="submit">Post it</button>
+                        <div class="form-status" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </section>
 
-                        <div class="col-md-12 text-center">
-                            <button type="submit">Send Message</button>
-                            <div class="form-status mt-3 d-none" role="status" aria-live="polite"></div>
-                        </div>
-                    </div>
-                </form>
+        </main>
 
-            </div>
+        <footer class="colophon">
+            <span>&copy; <span id="year">2026</span> Muhammad Talha Hameed Khan. Set in Archivo, Newsreader and IBM Plex Mono. Hand-coded, no template.</span>
+            <nav aria-label="Elsewhere">
+                <a href="https://www.linkedin.com/in/muhammadtalhahameed/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/mr-talha" target="_blank" rel="noopener">GitHub</a>
+                <a href="assets/resume/MTalhaDotnetFullStack.pdf" target="_blank" rel="noopener">CV</a>
+                <a href="#main">Back to the front &uarr;</a>
+            </nav>
+        </footer>
+    </div>
 
-        </section><!-- /Contact Section -->
-
-    </main>
-
-    <footer id="footer" class="footer light-background">
-        <div class="container">
-            <h3 class="sitename">Talha</h3>
-            <p>Thank you for visiting my site. I look forward to hearing from you :)</p>
-            <div class="social-links d-flex justify-content-center">
-                <a href="assets/resume/MTalhaDotnetFullStack.pdf" target="_blank"><i class="bi bi-file-earmark-person"></i></a>
-                <a href="https://github.com/mr-talha" target="_blank"><i class="bi bi-github"></i></a>
-                <a href="https://www.facebook.com/talha.hameed.75" target="_blank"><i class="bi bi-facebook"></i></a>
-                <a href="https://www.instagram.com/tal_haha.27/" target="_blank"><i class="bi bi-instagram"></i></a>
-                <a href="https://www.linkedin.com/in/muhammadtalhahameed/" target="_blank"><i class="bi bi-linkedin"></i></a>
+    <!-- ================= Articles ================= -->
+    <dialog class="project" id="p-pfas" aria-labelledby="p-pfas-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-pfas-t">PFAS Portal Assistant</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A chatbot built into an internal company portal. It answers staff questions from the portal&#x27;s own data, using a language model that runs on the company&#x27;s own server, so nothing is sent to a third party.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Built the floating Portal Assistant and an embeddable chat widget that can sit on other pages.</li>
+                    <li>Wrote the retrieval layer. Portal data (units, projects, staff directory, calendar, announcements, news, courses, documents) becomes short snippets, cached for five minutes. The best twelve for each question go to the model.</li>
+                    <li>Added synonym handling, so &quot;staff&quot;, &quot;people&quot; and &quot;colleague&quot; all find the same records.</li>
+                    <li>Kept private areas (tickets, expense claims, approvals, users) out of what the assistant can see.</li>
+                    <li>Added speech-to-text for the assistants, and did optimisation and batch processing work.</li>
+                    <li>The portal also has Ask PFAS, a chat over uploaded policy documents that uses local embeddings and the same model server.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">ASP.NET Core, Angular, SQL Server, Ollama (Llama 3.1 8B for chat, nomic-embed-text for embeddings), IIS</p>
+                <div class="dlg-gallery">
+                    <a href="assets/img/projects/pfas-assistant.svg" target="_blank" rel="noopener"><img src="assets/img/projects/pfas-assistant.svg" alt="PFAS Portal Assistant" loading="lazy"></a>
+                    <a href="assets/img/projects/pfas-assistant-flow.svg" target="_blank" rel="noopener"><img src="assets/img/projects/pfas-assistant-flow.svg" alt="PFAS Portal Assistant" loading="lazy"></a>
+                </div>
+                <p class="dlg-note">The images are illustrations of the design, not screenshots, because the portal is internal.</p>
             </div>
         </div>
-    </footer>
+    </dialog>
+    <dialog class="project" id="p-chatbot" aria-labelledby="p-chatbot-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-chatbot-t">PFAS Help Chatbot</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A standalone chatbot that answers questions about the PFAS Portal from a written help guide. It is set up on Bolnee-Chat, an open-source self-hosted RAG chatbot platform by Aniket Wathore. I did not build the platform.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Wrote the PFAS Portal help guide the bot answers from: every page, who can see it, and how to log in.</li>
+                    <li>Prepared the knowledge base and set up the bot, so it answers only from that guide and cites the source.</li>
+                    <li>Embeds on a site with a two-line snippet.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">Bolnee-Chat (Node, SQLite), any OpenAI-compatible model or a local Ollama model</p>
+                <div class="dlg-gallery">
+                    <a href="assets/img/projects/pfas-chatbot.svg" target="_blank" rel="noopener"><img src="assets/img/projects/pfas-chatbot.svg" alt="PFAS Help Chatbot" loading="lazy"></a>
+                </div>
+                <p class="dlg-note">The image is an illustration, not a screenshot.</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-radar" aria-labelledby="p-radar-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-radar-t">Opportunity Radar</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A small self-hosted system that finds remote jobs and freelance leads, filters out the junk, scores what is left, and tracks the work from proposal to invoice.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Collects leads from permitted sources and drops expired, duplicate and suspicious listings.</li>
+                    <li>Scores each lead with a breakdown you can read, and alerts me on Telegram or email.</li>
+                    <li>Kanban board per lead type, from draft proposal to signed contract, invoice, cash received and margin.</li>
+                    <li>Generates a tailored resume and cover letter per lead from my own CV. It only reorders and emphasises what is already there, and nothing is sent until I confirm.</li>
+                    <li>Status: the MVP is done and 46 automated tests pass. The live source connectors have not been run against the real APIs yet.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">Python 3.11, SQLite, web UI with kanban board, Telegram and SMTP alerts, optional read-only MCP connector</p>
+                <div class="dlg-gallery">
+                    <a href="assets/img/projects/opportunity-radar.svg" target="_blank" rel="noopener"><img src="assets/img/projects/opportunity-radar.svg" alt="Opportunity Radar" loading="lazy"></a>
+                </div>
+                <p class="dlg-note">The image is an illustration, not a screenshot.</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-tryon" aria-labelledby="p-tryon-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-tryon-t">Try It On Me</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A virtual try-on tool. Pick clothing images on a store page and see them on your own photo.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Chrome extension: click the icon on a product page, or right-click any image and choose &quot;Try this on me&quot;.</li>
+                    <li>A small local server keeps the API key private, downloads the store images and sends them to Pruna AI&#x27;s try-on model.</li>
+                    <li>Combine up to 11 images (for example a shirt and trousers) in one result.</li>
+                    <li>Only the portal and the extension can call the server, so other websites cannot use the key.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">Node.js, Chrome extension, Pruna AI p-image-try-on</p>
+                <div class="dlg-gallery">
+                    <a href="assets/img/projects/tryon.svg" target="_blank" rel="noopener"><img src="assets/img/projects/tryon.svg" alt="Try It On Me" loading="lazy"></a>
+                </div>
+                <p class="dlg-note">The image is an illustration, not a screenshot.</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-pms" aria-labelledby="p-pms-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-pms-t">PMS: hiring workflow on Kanboard</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A Kanboard-based project and workflow system that we extended for hiring and interviews: Kanban boards for tickets, candidate and job tracking, interview scheduling per ticket, interview artifacts in OneDrive or Drive, and automated notifications.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Built an interview and events module per ticket, with filters for date range, interview round and technology, plus project-level views.</li>
+                    <li>Set up email, Teams and Slack notifications, including interview reminders aimed at the right assignee.</li>
+                    <li>Added OneDrive and Google Drive integrations for interview artifacts, with video-to-audio conversion through FFmpeg and upload checks.</li>
+                    <li>Used Google Gemini to summarise descriptions and interview transcripts, and to write a final consolidated feedback summary.</li>
+                    <li>Extended the JSON-RPC API for creating, updating and syncing tasks, with request logging, pagination and extraction of embedded base64 images.</li>
+                    <li>Sped up board drag-and-drop and lazy-loaded task details.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">PHP (Kanboard plugins and themes), MySQL, JSON-RPC, OAuth (Google, Microsoft), Teams and Slack webhooks, SMTP, OneDrive and Drive APIs, FFmpeg, Google Gemini API, JavaScript</p>
+                <div class="dlg-gallery">
+                    <a href="assets/img/projects/pms-dashboard.webp" target="_blank" rel="noopener"><img src="assets/img/projects/pms-dashboard.webp" alt="PMS: hiring workflow on Kanboard" loading="lazy"></a>
+                    <a href="assets/img/projects/pms-workflow.svg" target="_blank" rel="noopener"><img src="assets/img/projects/pms-workflow.svg" alt="PMS: hiring workflow on Kanboard" loading="lazy"></a>
+                    <a href="assets/img/projects/pms-reports.webp" target="_blank" rel="noopener"><img src="assets/img/projects/pms-reports.webp" alt="PMS: hiring workflow on Kanboard" loading="lazy"></a>
+                </div>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-smartsell" aria-labelledby="p-smartsell-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-smartsell-t">SmartSell: multi-tenant shop management</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A multi-tenant SaaS for small shops covering orders, inventory, customers, accounts and reports. I built it with a friend; about 55 of the commits are mine.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Layered .NET 10 API (Api, Application, Domain, Infrastructure) with a React 18 and TypeScript client.</li>
+                    <li>Tenant isolation through a TenantId on every table and EF Core query filters. JWT auth, subscription plans, locations and audit fields.</li>
+                    <li>Customer 360 view: purchase history, balance, notes and follow-up flags.</li>
+                    <li>Fixed times showing five hours early and delivery dates drifting on save, by sorting out UTC and time-zone handling across the API and UI.</li>
+                    <li>Fixed dashboard KPIs that counted drafts as overdue, lists that silently cut off at 100 rows, and &quot;Adjust stock&quot; wiping the reorder level.</li>
+                    <li>Fixed a bug where adding a product from a vendor page called PUT /products/undefined, and tightened user creation and bank-account masking.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">.NET 10, ASP.NET Core, EF Core, React 18, TypeScript, Vite, SQL Server (dev), PostgreSQL (prod), Docker</p>
+                <div class="dlg-gallery">
+                    <a href="assets/img/projects/smartsell.svg" target="_blank" rel="noopener"><img src="assets/img/projects/smartsell.svg" alt="SmartSell: multi-tenant shop management" loading="lazy"></a>
+                </div>
+                <p class="dlg-note">The image is an illustration of the architecture, not a screenshot.</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-loopback" aria-labelledby="p-loopback-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-loopback-t">Loopback Analytics</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>An enterprise analytics platform behind internal dashboards and reporting, with Snowflake pipelines, live updates and tuned SQL models.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Built ASP.NET Core Web APIs for analytics and reporting workflows.</li>
+                    <li>Automated Snowflake to SQL Server pipelines with Azure Data Factory, removing manual reporting steps.</li>
+                    <li>Added real-time dashboard updates with SignalR and WebSockets, so data changes show without a page refresh.</li>
+                    <li>Optimised SQL Server models and queries for high-volume analytical workloads.</li>
+                    <li>Built reusable React and TypeScript components for the dashboards.</li>
+                    <li>Standardised code quality with ESLint, Prettier and Git hooks.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">ASP.NET Core, React, TypeScript, SignalR / WebSockets, SQL Server, Snowflake, Azure Data Factory, Azure</p>
+                <div class="dlg-gallery">
+                    <a href="assets/img/projects/loopback-dashboard.webp" target="_blank" rel="noopener"><img src="assets/img/projects/loopback-dashboard.webp" alt="Loopback Analytics" loading="lazy"></a>
+                    <a href="assets/img/projects/loopback-data-pipeline.webp" target="_blank" rel="noopener"><img src="assets/img/projects/loopback-data-pipeline.webp" alt="Loopback Analytics" loading="lazy"></a>
+                    <a href="assets/img/projects/loopback-realtime.webp" target="_blank" rel="noopener"><img src="assets/img/projects/loopback-realtime.webp" alt="Loopback Analytics" loading="lazy"></a>
+                </div>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-identity" aria-labelledby="p-identity-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-identity-t">Identity Server: central sign-in and SSO</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A standalone authentication and authorisation server that gives several internal applications one sign-in.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Developed the Identity Server used for authentication across multiple applications.</li>
+                    <li>Implemented single sign-on with consistent session handling.</li>
+                    <li>Diagnosed and fixed a long-standing SSO fault by tracing the auth flow end to end, which unblocked logins across connected systems.</li>
+                    <li>Standardised how client applications integrate with it.</li>
+                    <li>Improved stability and security with better logging and debugging around the auth flow.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">ASP.NET Core, Identity Server, OAuth2, OpenID Connect, JWT, SQL Server, .NET authentication middleware</p>
+                <div class="dlg-gallery">
+                    <a href="assets/img/projects/identity-sso-flow.webp" target="_blank" rel="noopener"><img src="assets/img/projects/identity-sso-flow.webp" alt="Identity Server: central sign-in and SSO" loading="lazy"></a>
+                    <a href="assets/img/projects/identity-architecture.webp" target="_blank" rel="noopener"><img src="assets/img/projects/identity-architecture.webp" alt="Identity Server: central sign-in and SSO" loading="lazy"></a>
+                </div>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-admin" aria-labelledby="p-admin-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-admin-t">Administration Portal: users and access</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A central admin interface for managing users, permissions and access policies across applications, integrated with the Identity Server.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Built the portal for creating, updating and maintaining user accounts.</li>
+                    <li>Implemented role-based and property-based access control for fine-grained permissions.</li>
+                    <li>Let administrators set user attributes that switch features on and off in each application.</li>
+                    <li>Integrated securely with the Identity Server for provisioning and authorisation.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">ASP.NET Core, React, TypeScript, SQL Server, RBAC, claims-based authorisation</p>
+                <div class="dlg-gallery">
+                    <a href="assets/img/projects/admin-portal-dashboard.webp" target="_blank" rel="noopener"><img src="assets/img/projects/admin-portal-dashboard.webp" alt="Administration Portal: users and access" loading="lazy"></a>
+                    <a href="assets/img/projects/admin-access-control.webp" target="_blank" rel="noopener"><img src="assets/img/projects/admin-access-control.webp" alt="Administration Portal: users and access" loading="lazy"></a>
+                </div>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-inventory" aria-labelledby="p-inventory-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-inventory-t">InventoryHub: IT asset management</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A self-hosted system for tracking IT assets and spares, in the spirit of Snipe-IT.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Assets with statuses, check-out and check-in, history, warranty dates and CSV export. Quantity-tracked stock with low-stock alerts.</li>
+                    <li>Credentials, Wi-Fi and printer logins encrypted at rest. Revealing a password needs its own permission and is logged.</li>
+                    <li>Role-based access with a permission matrix, plus extra grants per user. Every API endpoint is permission-protected.</li>
+                    <li>Audit log of every change and sign-in, a command palette, dark mode and a mobile layout.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">ASP.NET Core 10, React 19, TypeScript, Tailwind CSS 4, SQLite</p>
+                <div class="dlg-gallery">
+                    <a href="assets/img/projects/inventoryhub.svg" target="_blank" rel="noopener"><img src="assets/img/projects/inventoryhub.svg" alt="InventoryHub: IT asset management" loading="lazy"></a>
+                </div>
+                <p class="dlg-note">The image is an illustration with made-up sample rows, not a screenshot.</p>
+            </div>
+        </div>
+    </dialog>
 
-    <!-- Scroll Top -->
-    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-    <!-- Preloader -->
-    <div id="preloader"></div>
-
-    <!-- Vendor JS Files -->
-    <script defer src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script defer src="assets/vendor/aos/aos.js"></script>
-    <script defer src="assets/vendor/typed.js/typed.umd.js"></script>
-    <script defer src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-    <script defer src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-    <script defer src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-    <script defer src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-
-    <!-- Main JS File -->
-    <script defer src="assets/js/main.js"></script>
-
+    <script src="assets/js/site.js"></script>
 </body>
 
 </html>
