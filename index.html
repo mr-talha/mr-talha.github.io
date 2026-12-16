@@ -60,6 +60,8 @@
         <div class="ticker" aria-label="Recent notes">
             <span class="label">Lately</span>
             <div class="track">
+                <span>HR Portal and Employee Portal now share one PFAS sign-in</span>
+                <span>PFAS Network Console watches the office network from Zabbix and Omada</span>
                 <span>Speech-to-text added to the PFAS portal assistants</span>
                 <span>Llama 3.1 running on-prem through Ollama, no data leaves the server</span>
                 <span>SmartSell gets a Customer 360 view</span>
@@ -116,7 +118,7 @@
                         <h3>By the numbers</h3>
                         <ul class="numbers">
                             <li><span>Years shipping .NET</span><b>4<i>+</i></b></li>
-                            <li><span>Systems in the index</span><b>10</b></li>
+                            <li><span>Systems in the index</span><b>17</b></li>
                             <li><span>Students taught as a TA</span><b>200<i>+</i></b></li>
                             <li><span>Freelance rating</span><b>4.5<i>/5</i></b></li>
                         </ul>
@@ -128,7 +130,7 @@
                     <div>
                         <h3>Inside</h3>
                         <ul class="inside">
-                            <li><a href="#work"><span>Ten systems, indexed</span><span>A2</span></a></li>
+                            <li><a href="#work"><span>Seventeen systems, indexed</span><span>A2</span></a></li>
                             <li><a href="#corrections"><span>Bugs found and fixed</span><span>A3</span></a></li>
                             <li><a href="#career"><span>Career, in brief</span><span>B1</span></a></li>
                             <li><a href="#classifieds"><span>Work I take on</span><span>B2</span></a></li>
@@ -143,80 +145,129 @@
                 <div class="sec-head">
                     <span class="pg">A2</span>
                     <h2 id="work-h">The index</h2>
-                    <p>Ten systems I built or had a hand in. Open any row for the full story.</p>
+                    <p>Seventeen systems I built or had a hand in. Open any row for the full story.</p>
                 </div>
 
                 <div class="ix" role="list">
                     <div class="ix-head" aria-hidden="true"><span>No.</span><span>Project</span><span>Desk</span><span>Set in</span><span></span></div>
 
-                    <button class="ix-row" role="listitem" type="button" data-open="p-pfas" data-img="assets/img/projects/pfas-assistant-flow.svg">
+                    <button class="ix-row" role="listitem" type="button" data-open="p-voyager">
                         <span class="n">01</span>
+                        <span class="t"><b>Voyager</b><span>An agentic chatbot platform that answers from company documents and mail.</span></span>
+                        <span class="d">Applied AI</span>
+                        <span class="s">Angular, .NET, Python</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-dpe">
+                        <span class="n">02</span>
+                        <span class="t"><b>Document Processing Engine</b><span>Turns documents and mailboxes into searchable knowledge, with access set per document.</span></span>
+                        <span class="d">Applied AI</span>
+                        <span class="s">Angular, .NET, Python, Kafka</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-pfas" data-img="assets/img/projects/pfas-assistant-flow.svg">
+                        <span class="n">03</span>
                         <span class="t"><b>PFAS Portal Assistant</b><span>Answers staff questions from the portal's own data, with an on-prem model.</span></span>
                         <span class="d">Applied AI</span>
                         <span class="s">ASP.NET Core, Angular, Ollama</span>
                         <span class="r">Read</span>
                     </button>
                     <button class="ix-row" role="listitem" type="button" data-open="p-chatbot" data-img="assets/img/projects/pfas-chatbot.svg">
-                        <span class="n">02</span>
+                        <span class="n">04</span>
                         <span class="t"><b>PFAS Help Chatbot</b><span>A standalone bot that answers from a help guide I wrote, and cites it.</span></span>
                         <span class="d">Applied AI</span>
                         <span class="s">RAG, Bolnee-Chat</span>
                         <span class="r">Read</span>
                     </button>
                     <button class="ix-row" role="listitem" type="button" data-open="p-radar" data-img="assets/img/projects/opportunity-radar.svg">
-                        <span class="n">03</span>
+                        <span class="n">05</span>
                         <span class="t"><b>Opportunity Radar</b><span>Finds and scores remote work, drafts a CV per lead, sends nothing on its own.</span></span>
                         <span class="d">Automation</span>
                         <span class="s">Python, SQLite, Telegram</span>
                         <span class="r">Read</span>
                     </button>
                     <button class="ix-row" role="listitem" type="button" data-open="p-tryon" data-img="assets/img/projects/tryon.svg">
-                        <span class="n">04</span>
+                        <span class="n">06</span>
                         <span class="t"><b>Try It On Me</b><span>See clothes from any online store on your own photo.</span></span>
                         <span class="d">Generative AI</span>
                         <span class="s">Node.js, Chrome extension</span>
                         <span class="r">Read</span>
                     </button>
                     <button class="ix-row" role="listitem" type="button" data-open="p-pms" data-img="assets/img/projects/pms-dashboard.webp">
-                        <span class="n">05</span>
+                        <span class="n">07</span>
                         <span class="t"><b>PMS hiring workflow</b><span>Interviews scheduled, recorded, summarised by Gemini and announced in Teams.</span></span>
                         <span class="d">Automation</span>
                         <span class="s">PHP, Gemini, FFmpeg</span>
                         <span class="r">Read</span>
                     </button>
                     <button class="ix-row" role="listitem" type="button" data-open="p-smartsell" data-img="assets/img/projects/smartsell.svg">
-                        <span class="n">06</span>
+                        <span class="n">08</span>
                         <span class="t"><b>SmartSell</b><span>Multi-tenant shop management: orders, stock, customers, accounts.</span></span>
                         <span class="d">SaaS</span>
                         <span class="s">.NET 10, React, PostgreSQL</span>
                         <span class="r">Read</span>
                     </button>
                     <button class="ix-row" role="listitem" type="button" data-open="p-loopback" data-img="assets/img/projects/loopback-dashboard.webp">
-                        <span class="n">07</span>
+                        <span class="n">09</span>
                         <span class="t"><b>Loopback Analytics</b><span>Live dashboards, and Snowflake to SQL Server pipelines on Azure.</span></span>
                         <span class="d">Data</span>
                         <span class="s">ASP.NET Core, SignalR, Azure</span>
                         <span class="r">Read</span>
                     </button>
                     <button class="ix-row" role="listitem" type="button" data-open="p-identity" data-img="assets/img/projects/identity-sso-flow.webp">
-                        <span class="n">08</span>
+                        <span class="n">10</span>
                         <span class="t"><b>Identity Server</b><span>One sign-in for several apps, and the SSO fault I fixed.</span></span>
                         <span class="d">Security</span>
                         <span class="s">OAuth2, OIDC, JWT</span>
                         <span class="r">Read</span>
                     </button>
                     <button class="ix-row" role="listitem" type="button" data-open="p-admin" data-img="assets/img/projects/admin-portal-dashboard.webp">
-                        <span class="n">09</span>
+                        <span class="n">11</span>
                         <span class="t"><b>Administration Portal</b><span>Users, roles and per-user switches across applications.</span></span>
                         <span class="d">Access</span>
                         <span class="s">ASP.NET Core, React, RBAC</span>
                         <span class="r">Read</span>
                     </button>
                     <button class="ix-row" role="listitem" type="button" data-open="p-inventory" data-img="assets/img/projects/inventoryhub.svg">
-                        <span class="n">10</span>
+                        <span class="n">12</span>
                         <span class="t"><b>InventoryHub</b><span>IT assets and spares, with an encrypted vault and an audit log.</span></span>
                         <span class="d">Tools</span>
                         <span class="s">ASP.NET Core 10, React 19</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-llm">
+                        <span class="n">13</span>
+                        <span class="t"><b>PFAS In-house LLM</b><span>Llama and Qwen models served on the company's own machine for every portal assistant.</span></span>
+                        <span class="d">Applied AI</span>
+                        <span class="s">Ollama, Llama 3.1, Qwen 3</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-network">
+                        <span class="n">14</span>
+                        <span class="t"><b>PFAS Network Console</b><span>Live map of the office network, with one alert per root cause.</span></span>
+                        <span class="d">Monitoring</span>
+                        <span class="s">Python, FastAPI, Zabbix, Omada</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-hr">
+                        <span class="n">15</span>
+                        <span class="t"><b>HR Portal</b><span>Employees, leave, attendance, salary and onboarding for the HR team.</span></span>
+                        <span class="d">HR systems</span>
+                        <span class="s">ASP.NET Core, Angular, SQL Server</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-ess">
+                        <span class="n">16</span>
+                        <span class="t"><b>Employee Self Service</b><span>Where staff see their own leave, payslips, calendar and requests.</span></span>
+                        <span class="d">HR systems</span>
+                        <span class="s">ASP.NET Core, Angular</span>
+                        <span class="r">Read</span>
+                    </button>
+                    <button class="ix-row" role="listitem" type="button" data-open="p-print">
+                        <span class="n">17</span>
+                        <span class="t"><b>Print Tracker</b><span>Page counts and status for the office printers, read over SNMP.</span></span>
+                        <span class="d">Tools</span>
+                        <span class="s">ASP.NET Core, SNMP, SQL Server</span>
                         <span class="r">Read</span>
                     </button>
                 </div>
@@ -274,7 +325,7 @@
                 <div class="career">
                     <div class="jobs">
                         <article class="job">
-                            <div class="when">Oct 2023 &ndash;<br>present</div>
+                            <div class="when">Jun 2022 &ndash;<br>present</div>
                             <div>
                                 <h3>Full Stack .NET Developer</h3>
                                 <div class="where">Nexius, Lahore. Full-time.</div>
@@ -432,6 +483,44 @@
     </div>
 
     <!-- ================= Articles ================= -->
+    <dialog class="project" id="p-voyager" aria-labelledby="p-voyager-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-voyager-t">Voyager: agentic RAG chatbot</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A chatbot platform that answers from an organisation's own content. Separate agents route each question, retrieve the evidence and write the response.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Started the Angular frontend from scratch: the whole client app, about 217 files and 26,000 lines.</li>
+                    <li>Built the Outlook mailbox ingestion pipeline: connector screens, blob storage, a backend sync service and bulk email ingestion on the AI side. It later became the template for the Document Processing Engine.</li>
+                    <li>Built a knowledge-graph relationship explorer with Cytoscape.js, including a full-screen view and an Inferences page that syncs with the backend.</li>
+                    <li>Fixed streaming-chat reliability problems, including uneven SSE pacing and duplicate messages.</li>
+                    <li>Built the feedback module and the logic that routes feedback to the right subject-matter experts.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">Angular, TypeScript, ASP.NET Core, Python, Cytoscape.js, server-sent events</p>
+                <p class="dlg-note">Built at Nexius. It is not a public system, so there are no screenshots here.</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-dpe" aria-labelledby="p-dpe-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-dpe-t">Document Processing Engine</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>An enterprise document-intelligence platform. It ingests documents and email, extracts what is in them and makes it searchable.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Built Outlook mailbox ingestion on my own across all three services: OAuth connection, a background worker, Kafka events, .eml and .msg parsing, knowledge-graph extraction and the screens to manage it.</li>
+                    <li>Replaced status polling with live updates through SignalR, fed by Kafka consumers, with an activity log showing each batch and document.</li>
+                    <li>Cut model cost per batch by sending several chunks in one call instead of one call per chunk, covered by a pytest suite.</li>
+                    <li>Added role-based access down to individual documents and chunks, enforced in the API, the database and the search index.</li>
+                    <li>Stored the results of the PII and safety checks in the database, so they can be looked up later.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">Angular, ASP.NET Core, Python, FastAPI, Apache Kafka, SignalR, Microsoft Graph, Azure AI Search</p>
+                <p class="dlg-note">Built at Nexius. It is not a public system, so there are no screenshots here.</p>
+            </div>
+        </div>
+    </dialog>
     <dialog class="project" id="p-pfas" aria-labelledby="p-pfas-t">
         <div class="dlg-inner">
             <div class="dlg-head"><h3 id="p-pfas-t">PFAS Portal Assistant</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
@@ -651,6 +740,102 @@
                     <a href="assets/img/projects/inventoryhub.svg" target="_blank" rel="noopener"><img src="assets/img/projects/inventoryhub.svg" alt="InventoryHub: IT asset management" loading="lazy"></a>
                 </div>
                 <p class="dlg-note">The image is an illustration with made-up sample rows, not a screenshot.</p>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="project" id="p-llm" aria-labelledby="p-llm-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-llm-t">PFAS In-house LLM</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>The language models behind the PFAS Portal's assistants. They run on the company's own server through Ollama, so staff questions and company documents are never sent to an outside AI service.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Set up Llama 3.1 8B as the default chat model for the Portal Assistant, and Qwen 3 14B for Ask Clara, the compliance assistant that answers from the leave policy and uploaded company documents.</li>
+                    <li>Run nomic-embed-text locally for embeddings, so document search and the staff-question retrieval layer also stay on the server.</li>
+                    <li>Model names and the server address live in configuration, so a model can be swapped without a code change.</li>
+                    <li>Streamed replies to the browser, so answers appear as they are written.</li>
+                    <li>Documented the install and model pulls in the deployment runbook.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">Ollama, Llama 3.1 8B, Qwen 3 14B, nomic-embed-text, ASP.NET Core, IIS</p>
+                <p class="dlg-note">Hosted on the company's own hardware, so response speed depends on that machine.</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-network" aria-labelledby="p-network-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-network-t">PFAS Network Console</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A web console that shows the live state of an office network: what is up, what is down, what is connected where, and why a device is having trouble. It reads from Zabbix and a TP-Link Omada controller and never changes anything on either.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Live topology map with link load, connected clients and a simulate-failure view that shows what would go dark.</li>
+                    <li>Alerts grouped by root cause: when a switch fails you get one alert, not one per device behind it.</li>
+                    <li>Click an alert to see the device, its recent history and what to check first.</li>
+                    <li>Wi-Fi troubleshooting: a &quot;why can't it connect?&quot; check by MAC address, radio health and top users.</li>
+                    <li>Internet link traffic and scheduled speed tests, with an alert when the connection is slow.</li>
+                    <li>Notifications to Microsoft Teams, Telegram or any webhook, and a settings page to change alert rules without a restart.</li>
+                    <li>Packaged as a standalone Windows executable with a service installer, so it deploys to a server without Python.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">Python, FastAPI, Zabbix API, TP-Link Omada API, plain HTML, CSS and JavaScript, Windows service</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-hr" aria-labelledby="p-hr-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-hr-t">HR Portal</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>The HR team's side of the PFAS Portal: one place for employee records, leave, attendance, salary and onboarding. It is separate from the Employee Portal that staff use.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Built the HR dashboard, employee directory and an Add Employee form with photo upload and an IT equipment request that lands in the Inventory system.</li>
+                    <li>Onboarding flow that creates the employee record and their portal login together.</li>
+                    <li>Leave handling with approvals, balances, holidays and week-offs; salary imports and payslips.</li>
+                    <li>Attendance from Excel uploads and from the office fingerprint and face machines, read every five minutes. Excel uploads always win over machine data.</li>
+                    <li>Access split by team: HR manages HR permissions, IT manages logins, and only an Admin hands out the top-level ones.</li>
+                    <li>Authenticator-app two-factor sign-in and per-user idle timeouts, switched on by a setting.</li>
+                    <li>Tested end to end on a copy of the database, which turned up nine bugs that I then fixed, including leave balances being granted twice.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">ASP.NET Core, Angular, SQL Server, EF Core, TOTP two-factor, ZKTeco and Hikvision device protocols</p>
+                <p class="dlg-note">This is an internal system, so there are no screenshots here. Parts of the two-factor work are still being tested before they go live.</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-ess" aria-labelledby="p-ess-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-ess-t">Employee Self Service</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>The Employee Portal inside the PFAS Portal. Staff sign in with their usual portal login and see their own leave, payslips, calendar and requests, without asking HR.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Built it as its own full-screen section that opens like the Inventory system, on the same sign-in.</li>
+                    <li>Leave requests and balances, attendance, payslips, profile and a calendar that merges company events, holidays and personal leave.</li>
+                    <li>Employees can request IT equipment, and are notified when IT fulfils or rejects it.</li>
+                    <li>A &quot;My team&quot; view for managers, read-only, scoped on the server by who reports to whom.</li>
+                    <li>Kept to the existing API wherever possible. A new endpoint was added only where a feature could not work without one.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">Angular, ASP.NET Core, SQL Server</p>
+                <p class="dlg-note">This is an internal system, so there are no screenshots here.</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project" id="p-print" aria-labelledby="p-print-t">
+        <div class="dlg-inner">
+            <div class="dlg-head"><h3 id="p-print-t">Print Tracker</h3><button class="icon-btn" type="button" data-close aria-label="Close">&times;</button></div>
+            <div class="dlg-body">
+                <p>A tracker for the office printers: status and page counts, kept as history. It started as a standalone PowerShell tool and I moved it into the PFAS Portal.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Polls each printer over SNMP on a schedule, from inside the API.</li>
+                    <li>Replaced the old CSV and JSON files with database tables and imported the old history once.</li>
+                    <li>Access limited to Admins and the IT team.</li>
+                </ul>
+                <h4>Stack</h4>
+                <p class="dlg-stack">ASP.NET Core, SNMP, SQL Server, Angular</p>
             </div>
         </div>
     </dialog>
